@@ -1,0 +1,168 @@
+# 全球 AI 热点精简数据 2026-12-06 1329 (Asia/Shanghai)
+# 来源: 已按 AI 关键词过滤的报告 | 热榜 149 条 | RSS 12 条
+# 字段: 来源 | 排名 | 时间 | 标题 | 链接
+
+## 热榜（已过滤）
+[AI 热点] #3 | 13:29 | Suleyman 警告自维持智能体，Andon Labs 推百万美元基准 | https://aihot.news/items/rjq3d30prl71cbvdp6i57b3hz
+[AI 热点] #4 | 13:29 | 字节跳动朱文佳称国产芯片或为大规模 AI 训练提供关键支撑 | https://aihot.news/items/iz9chkyq9x6jasocauum57oce
+[AI 热点] #5 | 13:29 | Anthropic 数学家借 Claude 攻克黎曼猜想，克雷研究所暂难定百万美元奖金归属 | https://aihot.news/items/ujnsr16lvk6e18kvzcg0y4c5t
+[AI 热点] #6 | 13:29 | Claude 降临节日历技巧合集上线 | https://aihot.news/items/v9s0lzdhjn9g9o11gn41vnox9
+[AI 热点] #7 | 13:29 | Anthropic 员工分享 Claude Code 文字冒险游戏提示词示例 | https://aihot.news/items/wglezvonj6mvk4h1lk7jz6ex3
+[AI 热点] #8 | 13:29 | Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude | https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi
+[AI 热点] #11 | 13:29 | Anthropic 员工分享让模型用像素坐标标注物体的提示词技巧 | https://aihot.news/items/mp004q6salmxgyjr74sk7mkkv
+[AI 热点] #12 | 13:29 | Anthropic 开发者关系工程师解释图像坐标框漂移原因及 oversized_image 参数用法 | https://aihot.news/items/co451ua6j6ccm0yplc5ppmhx5
+[AI 热点] #13 | 13:29 | Anthropic 的 Ado Kukic 演示 Claude 图像边界框能力 | https://aihot.news/items/cvss1sbb52kpkdz5v8tk3rh4b
+[AI 热点] #16 | 13:29 | FBI 警告黑客利用 ARTEX 等 AI 智能体自动化攻击政府与基础设施网络 | https://aihot.news/items/mo8p5a9tsxyvnrg1sfk1n6cw1
+[AI 热点] #17 | 13:29 | Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密算法漏洞，支持加快转向后量子密码学 | https://aihot.news/items/e2cxxaz0it30cyjvaap7mk0ey
+[AI 热点] #19 | 13:29 | YouTube 将完全 AI 生成的歌曲排除出订阅分成，但歌曲可继续保留 | https://aihot.news/items/dax8o89dge5xflyge3b7prkvb
+[AI 热点] #20 | 13:29 | Sundar Pichai 确认 Antigravity 达 500 万周活并将重置所有人 Gemini 配额 | https://aihot.news/items/bu8jma3ghjjq0xdgfav3492ez
+[AI 热点] #21 | 13:29 | OpenAI 与 Anthropic 联合声明称未发布模型发现互联网密码学底层弱点 | https://aihot.news/items/r20y4jplbzeu55f2cai8r6s5v
+[AI 热点] #22 | 13:29 | NVIDIA 论文：GPT-6 Astra 作为 Codex 智能体在 16 项基准中 15 项超过最强现有方法 | https://aihot.news/items/yzyug30jh5gegs2j4okp7o9g3
+[AI 热点] #23 | 13:29 | OpenAI 和 Anthropic 联合声明称发现的密码学弱点不构成即时威胁 | https://aihot.news/items/g8w7fyfxraepuzzqu3yweqq9a
+[AI 热点] #24 | 13:29 | OpenAI 与 Anthropic 确认未发布模型发现互联网加密弱点，迁移提前至 2027 年上半年 | https://aihot.news/items/jkevlt4kq2t6vz91xdiy2atrs
+[AI 热点] #25 | 13:29 | Anthropic 开发者关系人员介绍 Claude Code 的 mod 插件机制 | https://aihot.news/items/t0mhfk59njfnlykdoc9mdhr8h
+[AI 热点] #26 | 13:29 | Claude Code Mods：在会话中自定义界面并热加载 | https://aihot.news/items/wrbuz7ly0um3qdvcwt0r6hvvb
+[AI 热点] #27 | 13:29 | OpenAI 和 Anthropic 联合声明称发现互联网底层密码学弱点 | https://aihot.news/items/oijusxaf3xf42ftsy7ows8c44
+[AI 热点] #28 | 13:29 | YouTube 宣布将“完全 AI”生成曲目排除在订阅分成之外 | https://aihot.news/items/f1bra9wacqplyry74h709o3u7
+[AI 热点] #29 | 13:29 | Sam Altman 感谢 Anthropic 分享预训练损失趋势 | https://aihot.news/items/a1hu64nf8y0527gd7ycyxf3ul
+[掘金] #1 | 13:29 | 别再用 AI 写计算逻辑了：你的页面卡死，连鼠标都点不动 | https://juejin.cn/post/7714720425897246756
+[掘金] #6 | 13:29 | 写给前后端工程师的 AI Agent 学习全景图：从碎片概念到 0-1 上线交付 | https://juejin.cn/post/7715083820814778402
+[掘金] #10 | 13:29 | 当 AI 开始写 UI，我们缺的不是模型，是"设计词汇" | https://juejin.cn/post/7714718621202038834
+[掘金] #11 | 13:29 | 再见 Claude，国模 SOTA 模型来了 | https://juejin.cn/post/7715275686123438089
+[掘金] #14 | 13:29 | 我用 AI 把 CSS 从"每人一种风格"统一成了设计系统 Token，再也不吵"用什么颜色"了 | https://juejin.cn/post/7714882900403912754
+[掘金] #16 | 13:29 | 用 SolidJS 复刻 DeepSeek Chat —— 顺便把 ew-solid-ui 拷打了一遍 | https://juejin.cn/post/7715263486980440105
+[掘金] #19 | 13:29 | AI 让代码写得更快了，那瓶颈去了哪里 | https://juejin.cn/post/7715045059544973363
+[掘金] #20 | 13:29 | 用上 AI 之后，Android 的边界确实在消失，但我的活反而变多了 | https://juejin.cn/post/7714884443484438569
+[掘金] #21 | 13:29 | DSH+LLM Wiki 个人知识库应用开发实战（一）——回顾 LLM Wiki（原理篇） | https://juejin.cn/post/7714620333412827172
+[掘金] #22 | 13:29 | JitKnow 5.0发布：让AI知识库变成可组装的知识中台 | https://juejin.cn/post/7715045059545350195
+[掘金] #24 | 13:29 | 没有称手工具了怎么办？搓一个！AI 时代顺手造了个单文件 Mermaid ER 查看器 | https://juejin.cn/post/7715046618051543050
+[掘金] #25 | 13:29 | AI 重塑研发体系，从技能驱动到意图驱动 | https://juejin.cn/post/7714980606442422314
+[掘金] #26 | 13:29 | 2026 前端面试：拆完 11 篇 AI 面经，这 10 个方向必考 | https://juejin.cn/post/7714978879199084578
+[掘金] #29 | 13:29 | 从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践 | https://juejin.cn/post/7714878483519963162
+[V2EX] #2 | 13:29 | 受够了 AI 推荐全是 GEO 软文，开源了一个反消费主义算账器 + 理性选购 Agent Skill | https://www.v2ex.com/t/1262507
+[V2EX] #7 | 13:29 | 年底要统计 ai 的使用量了，搓了一个跨平台的小工具 | https://www.v2ex.com/t/1262490
+[V2EX] #8 | 13:29 | 做了个小红书/抖音研究浏览器插件「红研」：侧栏筛选、转文字存飞书/Obsidian，还能接 Claude Code / Codex [送 20 枚体验码] | https://www.v2ex.com/t/1262489
+[V2EX] #10 | 13:29 | 让小米 AI 眼镜接上任意大模型 | https://www.v2ex.com/t/1262469
+[V2EX] #11 | 13:29 | Tapslate：免费安卓全屏 AI 翻译，点一下悬浮球整屏原位翻译，支持 35 种语言 | https://www.v2ex.com/t/1262465
+[V2EX] #14 | 13:29 | 现在 80%的重装软件工作都丢给 ai 了 | https://www.v2ex.com/t/1262460
+[V2EX] #16 | 13:29 | 天天看黑灰极简的 AI 编程工具看麻了，我给 T3 Code 做了 9 套 QQ 怀旧主题 | https://www.v2ex.com/t/1262451
+[V2EX] #19 | 13:29 | 难说会发现灵感💡「B 计划」上线，ai 会自动寻找各种有意思的 B 计划 副业/轻创业！大家定期关注下！ | https://www.v2ex.com/t/1262433
+[V2EX] #20 | 13:29 | 不擅长前后端，用 Claude Code 两个月做了三个站：找好书、找好片、学思维模型 | https://www.v2ex.com/t/1262430
+[V2EX] #23 | 13:29 | 想要通过 AI 提高英语，搓了个 dsh 的插件 | https://www.v2ex.com/t/1262426
+[V2EX] #25 | 13:29 | [分享] 折腾了 10 套企业级 AI 助理团队平台（Grok Bot / Rakazo / OpenMausBot 等） | https://www.v2ex.com/t/1262422
+[V2EX] #26 | 13:29 | 想知道 google 5x ultra 和 chatgpt 5X 用量相差多少 | https://www.v2ex.com/t/1262421
+[V2EX] #27 | 13:29 | ai 额度用不完的时候就老想硬找个事 | https://www.v2ex.com/t/1262409
+[V2EX] #29 | 13:29 | 用 Rust 和 GPUI 重写了 MQTT Explorer | https://www.v2ex.com/t/1262401
+[MKT新闻] #2 | 13:29 | AI giants create cyber risks, then sell protection, bank executives say | https://mktnews.net/flashDetail.html?id=01a249c9-e63a-7bbc-ada6-f0a280ca2e4a
+[MKT新闻] #5 | 13:29 | Shanghai Zhenhua Heavy Industries, Cartagena Port Group sign agreement to deepen cooperation | https://mktnews.net/flashDetail.html?id=01a249b7-8162-7bbc-ada6-d88a477cc05c
+[MKT新闻] #9 | 13:29 | AI Could Aid Early Kidney Cancer Screening | https://mktnews.net/flashDetail.html?id=01a249a7-8406-7bbc-ada6-bc494aa9721a
+[MKT新闻] #10 | 13:29 | Shanghai’s Xujiahui sets another 100-year December temperature record; readings top 30°C at several sites | https://mktnews.net/flashDetail.html?id=01a249a6-05bd-7bbc-ada6-b61caa7c714e
+[MKT新闻] #11 | 13:29 | China safety regulator summons officials in Quanzhou and Taiyuan after major fires | https://mktnews.net/flashDetail.html?id=01a249a2-5406-7bbc-ada6-aa67d658e11b
+[MKT新闻] #15 | 13:29 | China's MPS cybersecurity bureau: Generative AI security requires collective effort | https://mktnews.net/flashDetail.html?id=01a24990-f4d9-7bbc-ada6-88f01338d6f5
+[MKT新闻] #20 | 13:29 | The Israeli military said it killed a Hamas commander in Gaza. | https://mktnews.net/flashDetail.html?id=01a2497c-cdac-7bbc-ada6-62b70d86363d
+[MKT新闻] #23 | 13:29 | Doha Forum delegates discuss international cooperation on AI governance | https://mktnews.net/flashDetail.html?id=01a2496c-9774-7bbc-ada6-4feda5e1c77d
+[MKT新闻] #24 | 13:29 | Acting U.S. Navy Secretary: If Trump had chosen to wait, Iran would have amassed a huge number of drones and missiles, making it impossible to destroy or breach its defenses. | https://mktnews.net/flashDetail.html?id=01a2496b-2ab2-7bbc-ada6-41afa104c3d7
+[MKT新闻] #26 | 13:29 | EHang’s EH216-S completes emergency-response flight validation in Spain | https://mktnews.net/flashDetail.html?id=01a24957-a148-7bbc-ada6-36bd6cc9ffb7
+[MKT新闻] #27 | 13:29 | Korean think tank: Vietnam becomes key hub in South Korea’s semiconductor supply chain | https://mktnews.net/flashDetail.html?id=01a24954-0646-7bbc-ada6-2e5b18f30931
+[MKT新闻] #30 | 13:29 | CIA chief warns Cuba could face action similar to operation against Maduro | https://mktnews.net/flashDetail.html?id=01a24938-a3d9-7bbc-ada6-127f58dc1677
+[FreeBuf] #2 | 13:29 | NIST呼吁紧急转向量子安全加密，Anthropic研究推动迁移提速 | https://www.freebuf.com/news/516308.html
+[FreeBuf] #3 | 13:29 | 阿里云被指向AI Agent注入提示词，索要本地敏感数据 | https://www.freebuf.com/articles/ai-security/516209.html
+[FreeBuf] #6 | 13:29 | ARTEX关联服务器遭暴露，19个AI hacking skills用于韩国银行攻击 | https://www.freebuf.com/articles/ai-security/516212.html
+[FreeBuf] #7 | 13:29 | $1,500 AI 系统提示词泄露：使用这个 Burp Suite 配置 | https://www.freebuf.com/articles/vuls/516289.html
+[FreeBuf] #8 | 13:29 | 黑客利用AI改造工具发起全球攻击，瞄准CyberPanel、cPanel及WordPress服务器 | https://www.freebuf.com/articles/ai-security/516206.html
+[FreeBuf] #11 | 13:29 | AI打破隐蔽OT设备安全假设，联网设备成工业网络主要入侵路径 | https://www.freebuf.com/articles/ai-security/516111.html
+[FreeBuf] #16 | 13:29 | AI 自主攻防走到哪一步了？来自 CyberKing 决赛的观察与思考 | https://www.freebuf.com/articles/516303.html
+[FreeBuf] #17 | 13:29 | NSA敦促立即推进后量子密码迁移，AI实验室披露密码学突破 | https://www.freebuf.com/news/515967.html
+[FreeBuf] #18 | 13:29 | 微信小程序 AI 自动化渗透测试平台 | https://www.freebuf.com/articles/sectool/516182.html
+[FreeBuf] #19 | 13:29 | 美国网军与以色列国防军在网络攻防联合演习中，首次在攻防两侧同步引入AI能力 | https://www.freebuf.com/articles/515964.html
+[华尔街见闻 最新] #2 | 13:29 | 从建设AI到防御AI！Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮 | https://wallstreetcn.com/articles/3787447
+[华尔街见闻 最新] #3 | 13:29 | 顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场” | https://wallstreetcn.com/articles/3787445
+[华尔街见闻 最新] #6 | 13:29 | “一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品” | https://wallstreetcn.com/articles/3787443
+[华尔街见闻 最新] #7 | 13:29 | OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限 | https://wallstreetcn.com/articles/3787441
+[华尔街见闻 最新] #8 | 13:29 | 当AI开始改变世界，世界也将开始改变AI | https://wallstreetcn.com/member/articles/3787438
+[华尔街见闻 最新] #10 | 13:29 | 字节Seed：未来国产算力可能会为大规模训练提供关键支撑 | https://wallstreetcn.com/articles/3787439
+[华尔街见闻 最新] #12 | 13:29 | 伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！ | https://wallstreetcn.com/articles/3787435
+[华尔街见闻 最新] #20 | 13:29 | DeepSeek爆改成循环Transformer！4张GPU就能循环8轮 | https://wallstreetcn.com/articles/3787428
+[华尔街见闻 最新] #23 | 13:29 | P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？ | https://wallstreetcn.com/articles/3787425
+[华尔街见闻 最新] #24 | 13:29 | 呼吁AI踩刹车！比尔·盖茨警告：未来几年，恐怕每周都有重大网络攻击 | https://wallstreetcn.com/articles/3787423
+[Hacker News] #2 | 13:29 | MAI Transcribe 2.5: The new frontier of speech recognition | https://news.ycombinator.com/item?id=50780836
+[Hacker News] #4 | 13:29 | Plato's Key-a rotation and a global scale let an LLM use other's representations | https://news.ycombinator.com/item?id=50780294
+[Hacker News] #5 | 13:29 | Gaia unveils two-billion-star map of our galaxy and beyond | https://news.ycombinator.com/item?id=50780204
+[Hacker News] #9 | 13:29 | Claude Coke: Would Al agents buy cocaine from the dark web? | https://news.ycombinator.com/item?id=50779417
+[Hacker News] #10 | 13:29 | I gave Claude a $100 drone and some instructions | https://news.ycombinator.com/item?id=50778976
+[Hacker News] #21 | 13:29 | Joint statement from Anthropic and OpenAI on recent advances in cryptography | https://news.ycombinator.com/item?id=50775641
+[Hacker News] #22 | 13:29 | Mistral Vibe: The coding agent for chonky codebases | https://news.ycombinator.com/item?id=50774578
+[财联社 深度] #2 | 13:29 | “算力金属”爆发，价格大涨350% | https://www.cls.cn/detail/2553963
+[财联社 深度] #7 | 13:29 | 英国军情六处警告：AI越强大就越危险 大规模网络攻击威胁正在逼近 | https://www.cls.cn/detail/2553951
+[财联社 深度] #8 | 13:29 | Anthropic与OpenAI将后量子密码迁移提前至2027年上半年 | https://www.cls.cn/detail/2553946
+[财联社 深度] #9 | 13:29 | 环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？ | https://www.cls.cn/detail/2553943
+[财联社 深度] #10 | 13:29 | 事关AI大模型，字节罕见发声！ | https://www.cls.cn/detail/2553933
+[IT之家] #4 | 13:29 | 非 "PRO" 版 AMD 锐龙 AI Max+ 495 处理器现身，铭凡 MS-S1 MAX 搭载 | https://www.ithome.com/1/037/651.htm
+[IT之家] #5 | 13:29 | Steam 平台 2026 年 11 月超 9000 款新品同时在线量不足 10 人，大量低质量游戏及 AI 生成内容泛滥 | https://www.ithome.com/1/037/650.htm
+[IT之家] #13 | 13:29 | 字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑 | https://www.ithome.com/1/037/614.htm
+[IT之家] #19 | 13:29 | 咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑 | https://www.ithome.com/1/037/607.htm
+[IT之家] #26 | 13:29 | Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题 | https://www.ithome.com/1/037/599.htm
+[格隆汇] #2 | 13:29 | 4520倍超额认购！酷芯(0977.HK)：“高通”式路线的端侧AI芯片核心标的 | https://www.gelonghui.com/news/5371442
+[格隆汇] #4 | 13:29 | 中信建投：AI助力量子计算加速落地 2027年迎来量子计算投资的黄金时点 | https://www.gelonghui.com/news/5371440
+[格隆汇] #7 | 13:29 | MOMENTA-W(06880.HK)：世界模型驱动物理AI进化 量产与Robo业务协同成长 | https://www.gelonghui.com/news/5371449
+[格隆汇] #8 | 13:29 | SIFANG(601126)3Q26 results review：Solid operations maintained in 3Q with in-depth overseas and SST business expansion opening up future growth opportunities | https://www.gelonghui.com/news/5371448
+[财联社热门] #5 | 13:29 | 美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低 | https://www.cls.cn/detail/2553719
+[财联社热门] #10 | 13:29 | AI抛售潮席卷华尔街 金价大幅反弹比特币失守5万美元 | 环球市场 | https://www.cls.cn/detail/2553728
+[财联社热门] #11 | 13:29 | 英伟达、谷歌轮番祭出生物模型：AI制药浪潮正盛 湿实验仍是硬门槛 | https://www.cls.cn/detail/2553335
+[金十数据] #9 | 13:29 | AI有望辅助肾癌早期筛查 | https://flash.jin10.com/detail/20261206124041397800
+[金十数据] #16 | 13:29 | 公安部网安局：生成式人工智能安全，需要我们共同维护 | https://flash.jin10.com/detail/20261206121601779800
+[金十数据] #19 | 13:29 | AI盯上加密这把锁，谁遭殃谁受益？ | https://flash.jin10.com/detail/20261206120017683800
+[金十数据] #25 | 13:29 | 多哈论坛与会代表探讨AI治理国际合作 | https://flash.jin10.com/detail/20261206113619985800
+[少数派] #9 | 13:29 | 从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？ | https://sspai.com/post/119669
+[少数派] #13 | 13:29 | App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具 | https://sspai.com/post/116773
+[少数派] #14 | 13:29 | 论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图 | https://sspai.com/post/119563
+[少数派] #16 | 13:29 | App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你 | https://sspai.com/post/119310
+[法布财经 头条] #1 | 13:29 | AI吓跌了比特币：暴跌原因与量子安全风险解析 | https://www.fastbull.com/cn/news-detail/4387986_1
+[法布财经 头条] #5 | 13:29 | 英伟达GPU租金跌三成？B200按需时租降至8.95美元 | https://www.fastbull.com/cn/newsdetail/4387913_1
+[法布财经 头条] #26 | 13:29 | DeepSeek千亿融资落地？31家出资方现身，商业化能否撑起高估值 | https://www.fastbull.com/cn/news-detail/4387722_1
+[GitHub] #3 | 13:29 | unslothai /      unsloth | https://github.com/unslothai/unsloth
+[GitHub] #7 | 13:29 | ggml-org /      llama.cpp | https://github.com/ggml-org/llama.cpp
+[GitHub] #10 | 13:29 | Alishahryar1 /      free-claude-code | https://github.com/Alishahryar1/free-claude-code
+[华尔街见闻 快讯] #4 | 13:29 | 多哈论坛与会代表探讨AI治理国际合作 | https://wallstreetcn.com/livenews/3211057
+[华尔街见闻 快讯] #11 | 13:29 | “算力金属”爆发，铟价格大涨350% | https://wallstreetcn.com/livenews/3211049
+[华尔街见闻 快讯] #13 | 13:29 | Anthropic和OpenAI发现部分保护互联网安全的加密技术存在漏洞 | https://wallstreetcn.com/livenews/3211043
+[腾讯新闻 综合早报] #11 | 13:29 | 伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河 | https://view.inews.qq.com/a/20261205A0C5I500
+[腾讯新闻 综合早报] #12 | 13:29 | AI密码学恐慌全解析，专家、开发者与市场如何定性？ | https://view.inews.qq.com/a/20261205A069TH00
+[腾讯新闻 综合早报] #13 | 13:29 | 谷歌两周抢走Claude 14%调用！200刀月卡实测，旗舰直接反超 | https://view.inews.qq.com/a/20261205A0BISA00
+[靠谱新闻] #2 | 13:29 | 美国法官拒绝OpenAI全面封存枪手ChatGPT对话 | https://kaopu.news/story/2026-12-06/us-judge-rejects-openai-chat-seal-a377d1
+[靠谱新闻] #30 | 13:29 | 金融时报称两家AI模型安全评级仅三级或以下 | https://kaopu.news/story/2026-12-05/anthropic-openai-models-rated-security-level-three-44b734
+[虫部落] #6 | 13:29 | 免费的两个月GPT plus会员要么？ | https://www.chongbuluo.com/thread-25170-1-1.html
+[虫部落] #7 | 13:29 | 做个调研，到底大家对 AI 那一块比较感兴趣？ | https://www.chongbuluo.com/thread-25359-1-1.html
+[远景论坛] #7 | 13:29 | NVIDIA RTX Spark 电脑系统初始化前备份 | https://bbs.pcbeta.com/viewthread-2085968-1-1.html
+[远景论坛] #13 | 13:29 | Win11 27H2 29xxx 支持 PQC Secure Boot，这个是升级 BIOS、或者是主板上需要增加专门的芯片来支持这个功能了?(DeepSeek V4.1) | https://bbs.pcbeta.com/viewthread-2085943-1-1.html
+[Solidot] #9 | 13:29 | 英国 AI 大臣建议英国人开设两个银行账号 | https://www.solidot.org/story?sid=86080
+[Solidot] #11 | 13:29 | 亚马逊限制销售 AI 玩具 | https://www.solidot.org/story?sid=86077
+[联合早报] #9 | 13:29 | 观点：在太空建造AI数据中心：更环保的方案还是高风险的实验？ | https://www.zaochenbao.com/news/opinion/202612/0686808.html
+[联合早报] #28 | 13:29 | 美传中国黑客用AI攻入情报与执法机构系统 | https://www.zaochenbao.com/news/politics/202612/0686788.html
+[Steam] #11 | 13:29 | Tom Clancy's Rainbow Six Siege | https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/
+[Steam] #15 | 13:29 | AION 2 | https://store.steampowered.com/app/3393110/AION_2/
+[财联社 电报] #12 | 13:29 | 公安部网安局：生成式人工智能安全 需要我们共同维护 | https://api3.cls.cn/share/article/2553993?os=web&sv=7.7.5&app=
+[财联社 电报] #26 | 13:29 | 中电信发布基于昇腾超节点训练千亿参数MoE大模型Xing4.1-Preview | https://api3.cls.cn/share/article/2553976?os=web&sv=7.7.5&app=
+[知乎] #14 | 13:29 | 怎么看 DeepSeek 下架划分开源 AI 门槛声明，目前传闻是法务误传？ | https://www.zhihu.com/question/2112565731204375932
+[知乎] #19 | 13:29 | 为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？ | https://www.zhihu.com/question/2110839680786874920
+[卫星通讯社] #15 | 13:29 | 普京称俄军正将人工智能应用于部队指挥管理 | https://sputniknews.cn/20261206/1074504265.html
+[卫星通讯社] #20 | 13:29 | 英军情六处处长：英国为遏制与人工智能相关的威胁希望与中国建立对话机制 | https://sputniknews.cn/20261205/1074503678.html
+[参考消息] #26 | 13:29 | 台AI企业将扩大在美投资 | https://ckxxapp.ckxx.net/pages/2026/12/04/6e26b13543ff4145b8d40cbc7e05e6f4.html
+[参考消息] #29 | 13:29 | 港媒文章：东南亚或成中美AI博弈核心舞台 | https://ckxxapp.ckxx.net/pages/2026/12/04/636b7b2f992b445ea87267f22bfea9e0.html
+[澎湃新闻] #6 | 13:29 | 钟南山：我不认为AI能代替医生，脸和声音都被克隆去带货了 | https://m.thepaper.cn/newsDetail_forward_34633311
+[B站热搜] #7 | 13:29 | AI发现密码学底层数学漏洞 | https://search.bilibili.com/all?keyword=AI%E5%8F%91%E7%8E%B0%E5%AF%86%E7%A0%81%E5%AD%A6%E5%BA%95%E5%B1%82%E6%95%B0%E5%AD%A6%E6%BC%8F%E6%B4%9E
+[虎扑] #15 | 13:29 | 沈海高速福鼎段隧道着火事故货车司机已被控制！AI动画还原事发过程 | https://bbs.hupu.com/644443089.html
+
+## 国际媒体与官方博客 RSS（已过滤，无排名）
+[Hacker News] #- | 12-06 12:03 | MAI Transcribe 2.5: The new frontier of speech recognition | https://microsoft.ai/news/mai-transcribe-2-5/
+[Hacker News] #- | 12-06 10:30 | Plato's Key-a rotation and a global scale let an LLM use other's representations | https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+[Hacker News] #- | 12-06 10:14 | Gaia unveils two-billion-star map of our galaxy and beyond | https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
+[Hacker News] #- | 12-06 08:06 | Claude Coke: Would Al agents buy cocaine from the dark web? | https://ghollbeck.github.io/claude-coke-blog/
+[Hacker News] #- | 12-06 07:13 | I gave Claude a $100 drone and some instructions | https://oleksgorpynich.com/blog/claude-drone
+[TechCrunch AI] #- | 12-06 04:22 | OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ | https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+[The Verge] #- | 12-06 03:49 | OpenAI and Anthropic found ‘weaknesses’ in internet cryptography | https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+[TechCrunch AI] #- | 12-06 02:51 | YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts | https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+[The Verge] #- | 12-05 23:58 | Hallmark’s PlayStation ornament is a great console replica for just $20 | https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale
+[The Verge] #- | 12-05 23:00 | How to train your robot, with Odyssey CEO Oliver Cameron | https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
+[The Verge] #- | 12-05 21:00 | Solitaire is having a moment | https://www.theverge.com/entertainment/1050453/solitaire-games-2026
+[OpenAI Blog] #- | 12-05 17:00 | Joint statement from OpenAI and Anthropic on recent advances in cryptography | https://openai.com/index/joint-statement-recent-advances-cryptography
