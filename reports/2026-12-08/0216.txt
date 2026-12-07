@@ -1,0 +1,134 @@
+# 全球 AI 热点精简数据 2026-12-08 0216 (Asia/Shanghai)
+# 来源: 已按 AI 关键词过滤的报告 | 热榜 119 条 | RSS 8 条
+# 字段: 来源 | 排名 | 时间 | 标题 | 链接
+
+## 热榜（已过滤）
+[AI 热点] #2 | 02:15 | Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议 | https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh
+[AI 热点] #3 | 02:15 | Claude Code 推出 Advisor 模式：让更强模型在关键时刻介入 | https://aihot.news/items/lv1a64iobgpoqgi6txy2z9y14
+[AI 热点] #12 | 02:15 | 蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型 | https://aihot.news/items/z2t73byvtylpl830uom6uk14p
+[AI 热点] #13 | 02:15 | 千问创作首发上线阿里视频生成大模型 HappyWan | https://aihot.news/items/exp4qrc72ifc6w7ugzvi5gdud
+[AI 热点] #14 | 02:15 | GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一 | https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh
+[AI 热点] #15 | 02:15 | AWS 实战讲解用 AgentCore Gateway 统一 AI 智能体的多服务鉴权 | https://aihot.news/items/ind1ot7is1uzj1rhpcrhrdnd5
+[AI 热点] #17 | 02:15 | Cognition 推出 Devin Red Teaming 智能体红队测试 | https://aihot.news/items/ebgx9z5bib662e9xecq1mdbrf
+[AI 热点] #18 | 02:15 | Cognition 推出 Devin Red Teaming，用智能体集群模拟攻击并自动修复漏洞 | https://aihot.news/items/sex4egcywdny25ha4yubabj4k
+[AI 热点] #19 | 02:15 | 澳大利亚联邦银行如何用 Amazon Bedrock AgentCore 构建智能体数据血缘 | https://aihot.news/items/f7ubxa6m3pjps37zl3jsogu08
+[AI 热点] #21 | 02:15 | AWS 分享用 Quick 与 Bedrock AgentCore Gateway 将仪表板、数据集和智能体整合进同一对话的架构 | https://aihot.news/items/qpotm1zls3xi67qdhfrtwvgbv
+[AI 热点] #22 | 02:15 | 如何用 Agent To Quick Skill 将 Microsoft Copilot 智能体迁移到 AWS Quick | https://aihot.news/items/dj9r8ehbmvjlwn2hf8k6plnls
+[AI 热点] #26 | 02:15 | 在 Amazon SageMaker AI 上用 SGLang 前缀缓存加速 LLM 推理的实测教程 | https://aihot.news/items/jltkt4h2gn9bousic9jtxq0k8
+[AI 热点] #28 | 02:15 | AWS 用强化学习训练生物医学数据库 Agent，Qwen3.6-27B 准确率从 47.8% 提升至 73.2% | https://aihot.news/items/b8xnnqpzpbumrfzb96tf36rf1
+[AI 热点] #29 | 02:15 | AWS Quick 如何用 agentic OS 运行和协调智能体 | https://aihot.news/items/z1ddl6g4gq0ohmhremigo0vq3
+[AI 热点] #30 | 02:15 | 以系统为先：AWS 提出基础模型开发的智能体方法 | https://aihot.news/items/chl6d137u9me9nkvekaiu23rb
+[掘金] #2 | 02:15 | 我是如何在一张2000元的卡上把 Qwen4-35B-A3B 从 8tok/s 调到 80tok/s 的？ | https://juejin.cn/post/7715284568967462962
+[掘金] #3 | 02:15 | 怎么让 AI 写十万行代码不腐化：我的 AGENTS.md、Pre-Push 门禁与活体 Wiki | https://juejin.cn/post/7715588442160742440
+[掘金] #5 | 02:15 | 当你的竞争对手是一个会用 AI 的实习生 | https://juejin.cn/post/7716068321631928320
+[掘金] #9 | 02:15 | Android 面试系列之-lifecycleScope 和 CoroutineScope(Dispatchers.Main) | https://juejin.cn/post/7715699153422598186
+[掘金] #10 | 02:15 | 绝了，Gemini 可以免费白嫖了 | https://juejin.cn/post/7716453038512472090
+[掘金] #13 | 02:15 | 一个被身份证认证逼出来的开源项目：AI 辅助开发实战 | https://juejin.cn/post/7715821520794615818
+[掘金] #15 | 02:15 | 看起来快 4 倍，实测只快 4%：Strata 与 llama.cpp 的 200K 长上下文对决！ | https://juejin.cn/post/7715588442151288847
+[掘金] #21 | 02:15 | WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台 | https://juejin.cn/post/7715492239975350307
+[掘金] #22 | 02:15 | 用蜜标遏制 AI 智能体 | https://juejin.cn/post/7715390924106448896
+[掘金] #26 | 02:15 | DSH+LLM Wiki 个人知识库应用开发实战（二）——DeepSeek Harness 接入 LLM Wiki（实操篇） | https://juejin.cn/post/7715389266349817907
+[掘金] #27 | 02:15 | 被裁、转 AI 这一年：AI 坐上主驾后，普通程序员怎么稳住自己 | https://juejin.cn/post/7716009341855039498
+[掘金] #28 | 02:15 | Google 快了 3 倍，苹果迟到 2 年——这周移动 AI 两件大事 | https://juejin.cn/post/7716008849086742571
+[掘金] #30 | 02:15 | WorkBuddy 医学科研全流程实战指南：从临床数据清洗、选题检索到审稿投稿的 AI Agent 工作流 | https://juejin.cn/post/7715492239975383075
+[FreeBuf] #1 | 02:15 | 研究：将恶意请求植入AI Agent计划，可绕过安全拒绝机制 | https://www.freebuf.com/articles/ai-security/516555.html
+[FreeBuf] #3 | 02:15 | NSA要求AI实验室暂停AI密码研究，正酝酿更严格管控措施 | https://www.freebuf.com/articles/ai-security/516437.html
+[FreeBuf] #4 | 02:15 | AI Agent人工审批与守卫模型的失效分析 | https://www.freebuf.com/articles/ai-security/515209.html
+[FreeBuf] #7 | 02:15 | OpenAI与Anthropic证实AI测试发现互联网加密弱点，美政府据此发布迁移预警 | https://www.freebuf.com/news/516345.html
+[FreeBuf] #9 | 02:15 | NIST呼吁紧急转向量子安全加密，Anthropic研究推动迁移提速 | https://www.freebuf.com/news/516308.html
+[FreeBuf] #11 | 02:15 | 阿里云被指向AI Agent注入提示词，索要本地敏感数据 | https://www.freebuf.com/articles/ai-security/516209.html
+[FreeBuf] #12 | 02:15 | 你的API Key真的安全吗？LiteLLM供应链投毒事件复盘 | https://www.freebuf.com/articles/516302.html
+[FreeBuf] #15 | 02:15 | ARTEX关联服务器遭暴露，19个AI hacking skills用于韩国银行攻击 | https://www.freebuf.com/articles/ai-security/516212.html
+[FreeBuf] #16 | 02:15 | $1,500 AI 系统提示词泄露：使用这个 Burp Suite 配置 | https://www.freebuf.com/articles/vuls/516289.html
+[FreeBuf] #17 | 02:15 | 黑客利用AI改造工具发起全球攻击，瞄准CyberPanel、cPanel及WordPress服务器 | https://www.freebuf.com/articles/ai-security/516206.html
+[FreeBuf] #20 | 02:15 | AI打破隐蔽OT设备安全假设，联网设备成工业网络主要入侵路径 | https://www.freebuf.com/articles/ai-security/516111.html
+[V2EX] #8 | 02:15 | 读了一堆文章书籍还是不成体系？我做了个笔记 + 脑图 + AI 的阅读助手 | https://www.v2ex.com/t/1262896
+[V2EX] #9 | 02:15 | 做了一个开源免费的 AI 运维终端 aiopsterm：免装远端 Agent、支持跳板机/K8s/DB，还能用飞书/Telegram 远程控终端和 Codex | https://www.v2ex.com/t/1262895
+[V2EX] #11 | 02:15 | 我用 Swift 6 + sing-box 写了开源 Mac 代理与 AI 用量工具 Pax Connect（v1.0.2，支持 brew） | https://www.v2ex.com/t/1262885
+[V2EX] #13 | 02:15 | 做了个六人桌德州扑克策略，完整实现 Pluribus 超人 AI | https://www.v2ex.com/t/1262886
+[V2EX] #18 | 02:15 | 我做了个 Edge 网页批注和 AI 伴读扩展 Readless，v1.0 刚过审上架 | https://www.v2ex.com/t/1262866
+[V2EX] #22 | 02:15 | 分享一个自动化测试中 AI 干的蠢事 | https://www.v2ex.com/t/1262858
+[V2EX] #25 | 02:15 | Claude Team 是啥？稳不稳？ | https://www.v2ex.com/t/1262850
+[V2EX] #28 | 02:15 | ClaudeCode 封号之后 还能退款吗？ | https://www.v2ex.com/t/1262846
+[V2EX] #29 | 02:15 | qwen4 35ba3b iq3_xxs 在 intel a750 8g 上跑出了单流 75tps decode | https://www.v2ex.com/t/1262843
+[MKT新闻] #2 | 02:15 | Nestlé said it has found no impact on its operations from the cybersecurity incident so far and that operations are running normally. | https://mktnews.net/flashDetail.html?id=01a251af-32dd-7bbc-adc5-de063b852443
+[MKT新闻] #12 | 02:15 | The Wall Street Journal reports that California lawmakers are seeking to place safety auditors at AI companies. | https://mktnews.net/flashDetail.html?id=01a251a6-b1c7-7bbc-adc5-892a258fb421
+[MKT新闻] #13 | 02:15 | An NVIDIA investor sued the company in Delaware Chancery Court on Friday, alleging its board breached fiduciary and corporate governance duties by deciding to reappoint Jensen Huang as CEO just 11 days after his resignation. | https://mktnews.net/flashDetail.html?id=01a251a1-ec78-7bbc-adc5-81c4155c982c
+[MKT新闻] #14 | 02:15 | Iran’s IRGC says three tankers hit mines and caught fire near Strait of Hormuz | https://mktnews.net/flashDetail.html?id=01a251a0-8a50-7bbc-adc5-7c429415750b
+[MKT新闻] #17 | 02:15 | Eli Lilly (LLY.N) raised its quarterly dividend by 15% and authorized a $30 bln share repurchase program. | https://mktnews.net/flashDetail.html?id=01a2519a-1f5a-7bbc-adc5-60d9c6291244
+[MKT新闻] #18 | 02:15 | The Times reports that U.S. officials confirmed there are no plans for Ukrainian representatives to attend the G20 summit, despite Ukraine’s last-ditch lobbying for a place. | https://mktnews.net/flashDetail.html?id=01a25192-7043-7bbc-adc5-5b20579f19e7
+[MKT新闻] #29 | 02:15 | ECB chief economist candidate Brunnermeier: The ECB must deliver inflation that is no longer a concern and remain flexible. | https://mktnews.net/flashDetail.html?id=01a25188-4dc2-7bbc-adc5-06b3dbb7f762
+[IT之家] #4 | 02:15 | 漫威影业总裁凯文・费奇：《复仇者联盟 5》未使用 AI，对 AI 生成剧本与表演没兴趣 | https://www.ithome.com/1/038/303.htm
+[IT之家] #6 | 02:15 | 哈佛研究：美国仅 2.9% 消费者为 AI 付费，OpenAI ChatGPT、谷歌 Gemini 等一年留存率暴跌超 5 成 | https://www.ithome.com/1/038/300.htm
+[IT之家] #7 | 02:15 | Meta 旗下 AI 智能体应用 Muse 登陆欧盟地区 App Store | https://www.ithome.com/1/038/299.htm
+[IT之家] #10 | 02:15 | Epic CEO 斯威尼回怼《堡垒之夜》使用 AI 素材争议：我们全面拥抱 AI | https://www.ithome.com/1/038/295.htm
+[IT之家] #14 | 02:15 | SQLite 已发布最后一个纯人工编写版本，项目将引入 AI 协作 | https://www.ithome.com/1/038/289.htm
+[IT之家] #15 | 02:15 | 视频生成模型 MAGI-2 API 上线：1080P 每秒 0.5 元，Batch API 每秒 0.3 元 | https://www.ithome.com/1/038/287.htm
+[IT之家] #20 | 02:15 | 微软 CEO 纳德拉：企业使用最好的前沿 AI 模型未必会带来提升，动态调度更重要 | https://www.ithome.com/1/038/280.htm
+[财联社 深度] #3 | 02:15 | 从银行到律所，AI威胁加密安全的消息让咨询电话响到午夜 | https://www.cls.cn/detail/2555436
+[财联社 深度] #4 | 02:15 | 国际清算银行：这一轮AI产业链抛售潮是“健康调整” | https://www.cls.cn/detail/2555432
+[财联社 深度] #7 | 02:15 | 香港算力需求旺盛 中国电信100MW智算中心落地 “十五五”期间预计在港投入超百亿 | https://www.cls.cn/detail/2555425
+[财联社 深度] #21 | 02:15 | 海外研选 | 摩根士丹利：美国企业AI需求加速 明年Token支出或翻倍 | https://www.cls.cn/detail/2555260
+[财联社 深度] #29 | 02:15 | 贝索斯旗下蓝色起源融资超百亿美元！估值突破1400亿美元 OpenAI、英伟达入局 | https://www.cls.cn/detail/2555269
+[华尔街见闻 快讯] #4 | 02:15 | 纳斯达克100指数跌幅扩大至2%，标普跌超1.2%，道指跌0.7%，纳指跌1.8%，半导体指数跌超4.5%，费城银行指数跌1%。  闪迪、特斯拉跌11%，Anthropic跌8.2%，Cerebras系统、Nebius集团、英伟达至少跌6.4%。  谷歌A、中概股阿里巴巴涨1.3%。 | https://wallstreetcn.com/livenews/3211669
+[华尔街见闻 快讯] #15 | 02:15 | 摩根大通洽谈AI企业，实现个人智能体直接调用银行卡支付 | https://wallstreetcn.com/livenews/3211657
+[华尔街见闻 快讯] #21 | 02:15 | 法国官员Boone：人工智能（AI）是一项关键的金融稳定风险。 | https://wallstreetcn.com/livenews/3211651
+[华尔街见闻 快讯] #24 | 02:15 | 欧洲央行正在审查各银行应对前沿AI模型网络威胁的计划 | https://wallstreetcn.com/livenews/3211648
+[华尔街见闻 快讯] #29 | 02:15 | 英伟达、微软、OpenAI联手组建联盟，推进AI智能体互通 | https://wallstreetcn.com/livenews/3211643
+[ProductHunt] #2 | 02:15 | Gemini 4 Live & Live Translate | https://www.producthunt.com/products/gemini-6
+[ProductHunt] #10 | 02:15 | Morrow - Company Brain / Company OS | https://www.producthunt.com/products/morrow-5
+[ProductHunt] #14 | 02:15 | JetBrains Air in IDEs | https://www.producthunt.com/products/jetbrains
+[ProductHunt] #18 | 02:15 | Xtensio for Claude and ChatGPT | https://www.producthunt.com/products/xtensio
+[少数派] #15 | 02:15 | 从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？ | https://sspai.com/post/119669
+[少数派] #19 | 02:15 | App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具 | https://sspai.com/post/116773
+[少数派] #20 | 02:15 | 论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图 | https://sspai.com/post/119563
+[少数派] #22 | 02:15 | App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你 | https://sspai.com/post/119310
+[法布财经 头条] #3 | 02:15 | AI吓跌了比特币：暴跌原因与量子安全风险解析 | https://www.fastbull.com/cn/news-detail/4387986_1
+[法布财经 头条] #9 | 02:15 | 英伟达GPU租金跌三成？B200按需时租降至8.95美元 | https://www.fastbull.com/cn/newsdetail/4387913_1
+[法布财经 头条] #30 | 02:15 | DeepSeek千亿融资落地？31家出资方现身，商业化能否撑起高估值 | https://www.fastbull.com/cn/news-detail/4387722_1
+[华尔街见闻 最热] #5 | 02:15 | 纵火者来卖灭火器！银行业怒斥AI巨头 | https://wallstreetcn.com/articles/3787462
+[华尔街见闻 最热] #7 | 02:15 | 美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作 | https://wallstreetcn.com/articles/3787463
+[华尔街见闻 最热] #8 | 02:15 | 半夏李蓓对话洪灏：AI泡沫调整尚未结束，房地产渐入筑底阶段，明年或是中国未来五年的利率低点 | https://wallstreetcn.com/articles/3787483
+[华尔街见闻 最新] #17 | 02:15 | 马斯克：AI解开这道题，超级智能就来了 | https://wallstreetcn.com/charts/41960309
+[华尔街见闻 最新] #21 | 02:15 | 马斯克、奥特曼罕见同频：人类已身处AI奇点，超级智能海啸来了！ | https://wallstreetcn.com/articles/3787517
+[华尔街见闻 最新] #26 | 02:15 | AI基建烧钱潮遇阻，新云资本开支预期大砍40% | https://wallstreetcn.com/articles/3787507
+[格隆汇] #2 | 02:15 | 美股异动丨Meta盘初涨超5%，在欧盟推出个人AI智能体Muse | https://www.gelonghui.com/news/5372472
+[格隆汇] #5 | 02:15 | 南亚新材(688519.SH)：公司不同等级高速材料已在算力等相关产品实现规模化应用 | https://www.gelonghui.com/news/5372469
+[B站热搜] #4 | 02:15 | OpenAI称已证伪庞加莱猜想 | https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E5%B7%B2%E8%AF%81%E4%BC%AA%E5%BA%9E%E5%8A%A0%E8%8E%B1%E7%8C%9C%E6%83%B3
+[B站热搜] #16 | 02:15 | AI研究数学的上限究竟在哪 | https://search.bilibili.com/all?keyword=AI%E7%A0%94%E7%A9%B6%E6%95%B0%E5%AD%A6%E7%9A%84%E4%B8%8A%E9%99%90%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%93%AA
+[虫部落] #6 | 02:15 | 免费的两个月GPT plus会员要么？ | https://www.chongbuluo.com/thread-25170-1-1.html
+[虫部落] #7 | 02:15 | 做个调研，到底大家对 AI 那一块比较感兴趣？ | https://www.chongbuluo.com/thread-25359-1-1.html
+[财联社 电报] #7 | 02:15 | 财联社12月8日电，据报道，摩根大通正与人工智能企业洽谈，拟将个人智能体接入信用卡支付。 | https://api3.cls.cn/share/article/2555470?os=web&sv=7.7.5&app=
+[财联社 电报] #12 | 02:15 | 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通 | https://api3.cls.cn/share/article/2555462?os=web&sv=7.7.5&app=
+[远景论坛] #7 | 02:15 | NVIDIA RTX Spark 电脑系统初始化前备份 | https://bbs.pcbeta.com/viewthread-2085968-1-1.html
+[远景论坛] #13 | 02:15 | Win11 27H2 29xxx 支持 PQC Secure Boot，这个是升级 BIOS、或者是主板上需要增加专门的芯片来支持这个功能了?(DeepSeek V4.1) | https://bbs.pcbeta.com/viewthread-2085943-1-1.html
+[GitHub] #8 | 02:15 | unslothai /      unsloth | https://github.com/unslothai/unsloth
+[GitHub] #11 | 02:15 | flectar /      mail | https://github.com/flectar/mail
+[Steam] #8 | 02:15 | AION 2 | https://store.steampowered.com/app/3393110/AION_2/
+[Steam] #18 | 02:15 | Tom Clancy's Rainbow Six Siege | https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/
+[Hacker News] #9 | 02:15 | Little Snitch 7 is available | https://news.ycombinator.com/item?id=50797207
+[Hacker News] #21 | 02:15 | What AI math is like: a look into the sub-n-log-n multiplication algorithm | https://news.ycombinator.com/item?id=50792109
+[靠谱新闻] #11 | 02:15 | 黑客利用英伟达驱动漏洞入侵韩国AI数据中心 | https://kaopu.news/story/2026-12-07/nhn-cloud-gwangju-data-center-nvidia-driver-attack-3307a9
+[靠谱新闻] #19 | 02:15 | 阿莫戴称若中国参与全球应暂停AI发展 | https://kaopu.news/story/2026-12-07/dario-amodei-backs-global-ai-pause-26f611
+[快讯通] #17 | 02:15 | 据报道，摩根大通正与人工智能企业洽谈，拟将个人智能体接入信用卡支付。 | https://www.fastbull.com/cn/fastshort/4374031_204_1
+[快讯通] #21 | 02:15 | 欧洲央行执委提名人博纳：人工智能是一项关键的金融稳定风险。 | https://www.fastbull.com/cn/fastshort/4374023_212_1
+[参考消息] #18 | 02:15 | 美媒：AI从比特币的“保护者”变成“掠食者” | https://ckxxapp.ckxx.net/pages/2026/12/07/befaaafaf3194daaa667c6633f088254.html
+[参考消息] #25 | 02:15 | 美AI巨头发现加密体系底层漏洞 | https://ckxxapp.ckxx.net/pages/2026/12/06/d121781582f646a29c0695ec61c75529.html
+[Solidot] #3 | 02:15 | AI 订阅服务的留存率较低 | https://www.solidot.org/story?sid=86103
+[雪球] #4 | 02:15 | Anthropic | https://xueqiu.com/s/ANT
+[金十数据] #10 | 02:15 | 据华尔街日报：美国加州议员寻求在AI公司派驻安全审计员。 | https://flash.jin10.com/detail/20261208015646549800
+[知乎] #10 | 02:15 | 字节腾讯阿里等公司陷入算力饥渴，背后的原因是什么？国产算力生态还需要突破哪些技术瓶颈？ | https://www.zhihu.com/question/2113195573767698063
+[腾讯新闻 综合早报] #11 | 02:15 | 英伟达GPU驱动漏洞成突破口，韩国云厂商称数据中心遭网络攻击 | https://view.inews.qq.com/a/20261207A0BHN000
+[联合早报] #13 | 02:15 | 中国电信香港AI智算中心12月投产 为港大模型训练提供算力 | https://www.zaochenbao.com/news/hkMacao/202612/0786877.html
+[牛客网] #15 | 02:15 | 美团 AI 一面追问：MCP 和 Tool Calling 到底啥关系？ | https://www.nowcoder.com/discuss/959049834269282304
+[卫星通讯社] #16 | 02:15 | 美国公司谷歌、OpenAI和Anthropic应美国国家安全局要求暂停使用人工智能研究密码技术 | https://sputniknews.cn/20261207/1074520164.html
+
+## 国际媒体与官方博客 RSS（已过滤，无排名）
+[Hacker News] #- | 12-08 00:35 | Little Snitch 7 is available | https://www.obdev.at/products/littlesnitch/index.html
+[TechCrunch AI] #- | 12-07 23:47 | OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations | https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+[MIT Tech Review] #- | 12-07 21:10 | The Download: OpenAI’s chief scientist has an AI slowdown plan | https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/
+[TechCrunch AI] #- | 12-07 21:00 | QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety | https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/
+[The Verge] #- | 12-07 20:30 | Welcome to the age of AI paranoia | https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia
+[MIT Tech Review] #- | 12-07 19:21 | OpenAI’s chief scientist: “We must establish a stopping point” | https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+[TechCrunch AI] #- | 12-07 05:42 | Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation | https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+[TechCrunch AI] #- | 12-07 04:29 | Attorney General Todd Blanche doesn’t think Nvidia committed any crimes | https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
