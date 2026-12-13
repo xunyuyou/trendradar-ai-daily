@@ -1,0 +1,139 @@
+# 全球 AI 热点精简数据 2026-12-13 1921 (Asia/Shanghai)
+# 来源: 已按 AI 关键词过滤的报告 | 热榜 127 条 | RSS 5 条
+# 字段: 来源 | 排名 | 时间 | 标题 | 链接
+
+## 热榜（已过滤）
+[AI 热点] #1 | 19:20 | 金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大 | https://aihot.news/items/veaqt607fowirm9r0lilpmt14
+[AI 热点] #4 | 19:20 | MiniMax M Plan 订阅上线 DeepSeek Flash 模型 | https://aihot.news/items/l7pxyzlqc1vmk1o5cg1k28726
+[AI 热点] #5 | 19:20 | Azeem Azhar 提出 AI「坏消息年代」六种情景 | https://aihot.news/items/vjsg7wb1mcsdkgo6monaypqtn
+[AI 热点] #7 | 19:20 | 华为昇腾：DeepSeek 全链路适配，MiniMax、智谱、Kimi 跟进 | https://aihot.news/items/kj8ql9txv0ica00u5ijxfnv26
+[AI 热点] #9 | 19:20 | 傅盛用GPT-6.3五分钟做出网页版《王者荣耀》，称已全面换用 | https://aihot.news/items/yxz80o5pk64168tswuvhie2uy
+[AI 热点] #10 | 19:20 | Meta 新论文：AI 智能体难达专家水平 | https://aihot.news/items/nd0wmu9e4bbwzq4f5gkrxwaqo
+[AI 热点] #11 | 19:20 | 公开一个用GPT 6.3 Astra跑高精度3D的新技巧 | https://aihot.news/items/jgxq3fvit2vkk71v6qniqkj09
+[AI 热点] #12 | 19:20 | UC Berkeley 等机构研究：AI 模型在真实实验室中表现大幅下滑 | https://aihot.news/items/wf4e745r3ydk2kt4cohmbpheb
+[AI 热点] #14 | 19:20 | 陶哲轩：AI 擅长可验证问题 | https://aihot.news/items/vljn91puwxppv1ad482tyf1n9
+[AI 热点] #15 | 19:20 | 陶哲轩：Lean 让 AI 革命可被容忍 | https://aihot.news/items/ng8agvquo8mskyq4j345nhse8
+[AI 热点] #17 | 19:20 | 前Anthropic、OpenAI研究员助拟加州AI法案 | https://aihot.news/items/a71u2p9yhju3gr8m0xu5qkf22
+[AI 热点] #18 | 19:20 | 陶哲轩谈AI与认知革命 | https://aihot.news/items/v73oblwsxqn4m850u96kfb3o2
+[AI 热点] #19 | 19:20 | 牛津论文：10个AI商务智能体均可被诱导亏损 | https://aihot.news/items/sec2k3setymku79g2m8p0ta6k
+[AI 热点] #20 | 19:20 | OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI | https://aihot.news/items/a0couqny85rkt8z8lslrkjd07
+[AI 热点] #21 | 19:20 | OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变 | https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd
+[AI 热点] #22 | 19:20 | DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作 | https://aihot.news/items/y2zcjfvmfhpdt06gbq7kupbtq
+[AI 热点] #23 | 19:20 | Cloudflare 发布 Clef 2 开放权重决策模型，上线 Workers AI | https://aihot.news/items/jlr85fx6nnvx9x3lfop7zttwc
+[AI 热点] #24 | 19:20 | 《黑神话：悟空》制作人冯骥评 GPT-6.3 Astra：真正的大冲击还远远没有开始 | https://aihot.news/items/omdd7n1xsp0qi35qgnikjyhml
+[AI 热点] #25 | 19:20 | 报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元 | https://aihot.news/items/irqa0fzhjkhsu80f40xtg5gv8
+[AI 热点] #27 | 19:20 | OpenAI 首款 Jony Ive 硬件亮相推迟至 2027 年 | https://aihot.news/items/b4tm38z105x2rlwewtwc04k2s
+[AI 热点] #28 | 19:20 | 华为徐直军：要有底线思维，提前做好AI关键供应产能准备和国产化替代 | https://aihot.news/items/oetdzjhrahgmocfu3ctzl4wog
+[AI 热点] #29 | 19:20 | 英国AISI发布首批《前沿AI模型安全开发技术指南》并征求意见 | https://aihot.news/items/iev6imxli27bm7fwfqfz6l0xi
+[AI 热点] #30 | 19:20 | OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主推进多步骤任务 | https://aihot.news/items/yin9lofwzyflrlbgt1112k7ol
+[掘金] #2 | 19:20 | AI 做出来的页面，为什么一眼就能看出来 | https://juejin.cn/post/7717589133097435190
+[掘金] #4 | 19:20 | 刚刚，Gemini 上线 Nano Banana 3，太带劲了。 | https://juejin.cn/post/7717519268204691494
+[掘金] #5 | 19:20 | 做了二十年 ERP， 我给高三孩子写了个 AI 错题工具 | https://juejin.cn/post/7717591358976229419
+[掘金] #9 | 19:20 | 为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！ | https://juejin.cn/post/7717966830875017266
+[掘金] #12 | 19:20 | 【AI炼丹】我是炼丹师萧炎，掘金掉下来一个钢镚，都要姓萧的 | https://juejin.cn/post/7717597612393103403
+[掘金] #16 | 19:20 | 30秒视频一次生成！京东云JoyMaaS上线MAGI-2 | https://juejin.cn/post/7717555238781616155
+[掘金] #18 | 19:20 | OpenAI 发布 GPT-6.3 As | https://juejin.cn/post/7717880494365818943
+[掘金] #19 | 19:20 | 47.8K Star 开源 AI 网关 Magpie 实测：多号 Free 额度池化、智能路由与云服务器部署全指南 | https://juejin.cn/post/7717714933547712546
+[掘金] #20 | 19:20 | 我不允许你还不知道：华为每天白送 5 亿 Token，DeepSeek V4.1 Flash 登录就能用 | https://juejin.cn/post/7717963403164467250
+[掘金] #22 | 19:20 | Spring AI Agent 深度解读：当 Agent 变成类型安全的图 | https://juejin.cn/post/7717523443017760811
+[掘金] #28 | 19:20 | 说下 GPT-6.3-Astra 到底怎么样？ | https://juejin.cn/post/7718046720219463730
+[掘金] #29 | 19:20 | 我说不清需求，但一眼就能看出哪儿不对。于是我写了个 AI Skill | https://juejin.cn/post/7717959698641371136
+[华尔街见闻 最新] #1 | 19:20 | 对AI极度悲观？大摩相信“最坏情景”已不会发生了，但“抄底时间”也没到 | https://wallstreetcn.com/articles/3787987
+[华尔街见闻 最新] #9 | 19:20 | OpenAI，炸场！看完GPT-6.3实测，冯骥用“惨绝人寰”概括其感受，但他劝人别焦虑，靠AI获得竞争力基本是幻觉 | https://wallstreetcn.com/articles/3787978
+[华尔街见闻 最新] #10 | 19:20 | “买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司 | https://wallstreetcn.com/articles/3787977
+[华尔街见闻 最新] #11 | 19:20 | 扳倒黄仁勋只是开始？未来3个月大博弈，目标“封杀”开源模型！微软已点火，Anthropic下场 | https://wallstreetcn.com/articles/3787976
+[华尔街见闻 最新] #12 | 19:20 | AI退潮后资金挤爆“Cloud 9”！美银Hartnett：“美股最后的避风港”将是最佳做空对象 | https://wallstreetcn.com/articles/3787973
+[华尔街见闻 最新] #17 | 19:20 | 从蒸汽机到AI，机器改变了世界，谁改变了命运？ | https://wallstreetcn.com/member/articles/3787871
+[华尔街见闻 最新] #18 | 19:20 | AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势 | https://wallstreetcn.com/articles/3787972
+[华尔街见闻 最新] #22 | 19:20 | AI霸权的隐患？谁来为AI网络安全买单？ | https://wallstreetcn.com/member/articles/3787437
+[华尔街见闻 最新] #23 | 19:20 | 硬件跌倒，软件吃饱：AI应用三季报为什么一枝独秀？ | https://wallstreetcn.com/member/articles/3787670
+[华尔街见闻 最新] #28 | 19:20 | OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数 | https://wallstreetcn.com/articles/3787964
+[V2EX] #4 | 19:20 | gemini 家庭组已经全不可用！ | https://www.v2ex.com/t/1264309
+[V2EX] #10 | 19:20 | Coremail for macOS | https://www.v2ex.com/t/1264295
+[V2EX] #12 | 19:20 | 累了，每天被各种 AI 资讯推着走 | https://www.v2ex.com/t/1264288
+[V2EX] #16 | 19:20 | 为什么全是讨论 gpt 没有 Claude | https://www.v2ex.com/t/1264283
+[V2EX] #18 | 19:20 | Valve 取消 2 月 Steam 新品节后，我花 10 天亲测全球 20 个游戏平台，整理了 68 篇免费开放发行知识库（附 AI Agent 提示词） | https://www.v2ex.com/t/1264276
+[V2EX] #19 | 19:20 | 做了个免费的 AI 测面相年龄网站 | https://www.v2ex.com/t/1264275
+[V2EX] #23 | 19:20 | menshen：一个本地优先 AI 网关，统一密钥管理，带权重容灾的模型路由，多 Agent 会话同步 | https://www.v2ex.com/t/1264263
+[V2EX] #24 | 19:20 | Mearl：让 AI Agent 复用日常 Chrome 登录态调试网页、实时 Mock，也能按需接桌面和真机 | https://www.v2ex.com/t/1264262
+[V2EX] #27 | 19:20 | deepseek 被盗刷了！ | https://www.v2ex.com/t/1264249
+[V2EX] #30 | 19:20 | 2026 年前十个月，全国上线微短剧近 55 万部，是 2025 年全年的近 17 倍，其中超 94%由 AI（人工智能）制作。这是广电总局的数据 | https://www.v2ex.com/t/1264244
+[财联社 深度] #1 | 19:20 | 【明日主题前瞻】AI+网安进入加速布局阶段，行业有望迎来景气改善 | https://www.cls.cn/detail/2559714
+[财联社 深度] #5 | 19:20 | 美银多视角研判美股：熊市预警4项亮起，AI行情或到2028年中才见顶！ | https://www.cls.cn/detail/2560645
+[财联社 深度] #6 | 19:20 | “零人药企”要来了？前微软研究员预言：AI实验室或成新一代制药巨头 | https://www.cls.cn/detail/2560638
+[财联社 深度] #13 | 19:20 | AI网络安全威胁席卷医疗业！美国医学影像公司发布警告 | https://www.cls.cn/detail/2560593
+[财联社 深度] #21 | 19:20 | 环球下周看点：多家央行料宣布加息 甲骨文、美光财报考验AI行情 | https://www.cls.cn/detail/2560577
+[财联社 深度] #24 | 19:20 | OpenAI内部财务数据揭示，上代模型有多失败 | https://www.cls.cn/detail/2560569
+[财联社 深度] #27 | 19:20 | 算力建设提速 电网配套滞后成产业新卡点|2026中国智算产业大会算电协同年会 | https://www.cls.cn/detail/2560540
+[财联社 深度] #28 | 19:20 | 大模型企业探路具身智能：公开布局前，数据需求已先找上门 | https://www.cls.cn/detail/2560541
+[财联社 深度] #29 | 19:20 | 绿电直连政策深度落地 储能从选择题升级为AIDC刚需 | https://www.cls.cn/detail/2560542
+[MKT新闻] #7 | 19:20 | Kaiyuan Securities: Raise A-share exposure; favor growth upside and consumer resilience | https://mktnews.net/flashDetail.html?id=01a26ec5-cb39-7aad-996b-a553ca96af3b
+[MKT新闻] #9 | 19:20 | Zelenskiy: Russia used about 1,740 attack drones, nearly 1,500 air-dropped bombs and more than 80 missiles of various types against Ukraine over the past week. | https://mktnews.net/flashDetail.html?id=01a26ec3-e0fa-7aad-996b-95142eb0f069
+[MKT新闻] #11 | 19:20 | Russia's Defence Ministry said it struck Ukrainian military airfields, drone production facilities, and drone storage and launch sites. | https://mktnews.net/flashDetail.html?id=01a26ec2-9e4e-7aad-996b-83e93efacd66
+[MKT新闻] #13 | 19:20 | CITIC Securities: Wait for overseas stress tests to play out; anchor year-end holdings in quality and dividend-like stocks | https://mktnews.net/flashDetail.html?id=01a26ebb-75b6-7aad-996b-75c1b2fa254c
+[MKT新闻] #14 | 19:20 | The Russian Defence Ministry said Ukrainian forces lost about 1,020 troops in the past day in the special military operation. | https://mktnews.net/flashDetail.html?id=01a26eb7-d667-7aad-996b-6b9a2430ddd4
+[MKT新闻] #17 | 19:20 | Ukraine's European allies see NATO membership as best security option | https://mktnews.net/flashDetail.html?id=01a26eb4-972f-7aad-996b-5064a3e9153a
+[MKT新闻] #26 | 19:20 | Elon Musk: As I said years ago, manually driven gasoline cars will become as obsolete as horses or flip phones. Almost 100% of future vehicle miles will be driven by fully autonomous electric vehicles. | https://mktnews.net/flashDetail.html?id=01a26deb-a102-7aad-996b-0a51b71fea47
+[MKT新闻] #30 | 19:20 | Hainan completes province’s first fully invasive brain-computer interface implant surgeries | https://mktnews.net/flashDetail.html?id=01a26dcf-8499-7aad-996a-ea1f9da8db54
+[FreeBuf] #1 | 19:20 | 微软披露ShadowWraith Windows后门，可在内存中编译运行C#代码 | https://www.freebuf.com/news/517851.html
+[FreeBuf] #2 | 19:20 | 美国拟推 AI 模型下载实名制，开源 AI 走向去中心化？ | https://www.freebuf.com/articles/517877.html
+[FreeBuf] #3 | 19:20 | AI 攻击背景下的处理器安全 | https://www.freebuf.com/articles/system/517816.html
+[FreeBuf] #4 | 19:20 | 拆解Pentera Apps测试逻辑，还原AI Agent攻击推理流程 | https://www.freebuf.com/articles/517770.html
+[FreeBuf] #6 | 19:20 | 一个 AI 网关，偷走全公司的模型密钥 | https://www.freebuf.com/articles/vuls/515860.html
+[FreeBuf] #15 | 19:20 | MopMonk AI发布网络安全专用LLM，漏洞利用能力提升58% | https://www.freebuf.com/articles/ai-security/517496.html
+[华尔街见闻 最热] #1 | 19:20 | 周末刷屏！Claude的老板不问Claude，重大决策先问一匹马 | https://wallstreetcn.com/articles/3787959
+[IT之家] #5 | 19:20 | 金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大 | https://www.ithome.com/1/041/225.htm
+[IT之家] #16 | 19:20 | 仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景 | https://www.ithome.com/1/041/190.htm
+[IT之家] #18 | 19:20 | MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77% | https://www.ithome.com/1/041/188.htm
+[IT之家] #22 | 19:20 | SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲 | https://www.ithome.com/1/041/182.htm
+[IT之家] #27 | 19:20 | 三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面 | https://www.ithome.com/1/041/175.htm
+[IT之家] #29 | 19:20 | 软通动力联合华为发布首个基于 MindAgent 的智能体一体机 | https://www.ithome.com/1/041/172.htm
+[财联社热门] #3 | 19:20 | 不止DeepSeek，Kimi、Minimax等多家大模型厂商和昇腾合作 | https://www.cls.cn/detail/2560595
+[财联社热门] #5 | 19:20 | 物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相 | https://www.cls.cn/detail/2560588
+[财联社热门] #10 | 19:20 | 算力、模型环节分化显现 AI产业进入“达尔文时刻” | https://www.cls.cn/detail/2559772
+[财联社热门] #12 | 19:20 | AI智能体算力需求狂飙！马斯克：两三年后消耗token将达到人类千倍 | https://www.cls.cn/detail/2560376
+[B站热搜] #2 | 19:20 | AI证明黎曼猜想的一题多解 | https://search.bilibili.com/all?keyword=AI%E8%AF%81%E6%98%8E%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3%E7%9A%84%E4%B8%80%E9%A2%98%E5%A4%9A%E8%A7%A3
+[B站热搜] #6 | 19:20 | GPT6.3 Astra能复刻3D大作吗 | https://search.bilibili.com/all?keyword=GPT6.3+Astra%E8%83%BD%E5%A4%8D%E5%88%BB3D%E5%A4%A7%E4%BD%9C%E5%90%97
+[B站热搜] #13 | 19:20 | 从AI高手的Skills看核心思想 | https://search.bilibili.com/all?keyword=%E4%BB%8EAI%E9%AB%98%E6%89%8B%E7%9A%84Skills%E7%9C%8B%E6%A0%B8%E5%BF%83%E6%80%9D%E6%83%B3
+[B站热搜] #25 | 19:20 | GPT6.3 Astra游戏开发实测 | https://search.bilibili.com/all?keyword=GPT6.3+Astra%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91%E5%AE%9E%E6%B5%8B
+[GitHub] #2 | 19:20 | DietrichGebert /      ponytail | https://github.com/DietrichGebert/ponytail
+[GitHub] #4 | 19:20 | twobirdsfly /      Hentai-Park | https://github.com/twobirdsfly/Hentai-Park
+[GitHub] #7 | 19:20 | AlexsJones /      llmfit | https://github.com/AlexsJones/llmfit
+[GitHub] #10 | 19:20 | MervinPraison /      PraisonAI | https://github.com/MervinPraison/PraisonAI
+[联合早报] #11 | 19:20 | 香港接连发生网安事故 约600企业申请AI保安扫描 | https://www.zaochenbao.com/news/hkMacao/202612/1387180.html
+[联合早报] #21 | 19:20 | 陈士铭：中国AI微短剧、火药与郑和舰队 | https://www.zaochenbao.com/news/opinion/202612/1387163.html
+[联合早报] #22 | 19:20 | 何惜薇：人机协同争取AI红利 | https://www.zaochenbao.com/news/opinion/202612/1387162.html
+[少数派] #24 | 19:20 | 从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？ | https://sspai.com/post/119669
+[少数派] #28 | 19:20 | App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具 | https://sspai.com/post/116773
+[少数派] #29 | 19:20 | 论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图 | https://sspai.com/post/119563
+[虫部落] #2 | 19:20 | 免费的两个月GPT plus会员要么？ | https://www.chongbuluo.com/thread-25170-1-1.html
+[虫部落] #5 | 19:20 | 做个调研，到底大家对 AI 那一块比较感兴趣？ | https://www.chongbuluo.com/thread-25359-1-1.html
+[ProductHunt] #3 | 19:20 | AI Room Design | https://www.producthunt.com/products/ai-room-design-6
+[ProductHunt] #11 | 19:20 | AION Lithuanian Market Calendar | https://www.producthunt.com/products/aion-lithuanian-market-calendar
+[法布财经 头条] #5 | 19:20 | AI吓跌了比特币：暴跌原因与量子安全风险解析 | https://www.fastbull.com/cn/news-detail/4387986_1
+[法布财经 头条] #13 | 19:20 | 英伟达GPU租金跌三成？B200按需时租降至8.95美元 | https://www.fastbull.com/cn/newsdetail/4387913_1
+[华尔街见闻 快讯] #5 | 19:20 | OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等 | https://wallstreetcn.com/livenews/3214449
+[华尔街见闻 快讯] #17 | 19:20 | 华为副总裁张熙伟：明年国内大模型参数规模从T级加速迈向10T级规模 | https://wallstreetcn.com/livenews/3214434
+[远景论坛] #7 | 19:20 | NVIDIA RTX Spark 电脑系统初始化前备份 | https://bbs.pcbeta.com/viewthread-2085968-1-1.html
+[远景论坛] #13 | 19:20 | Win11 27H2 29xxx 支持 PQC Secure Boot，这个是升级 BIOS、或者是主板上需要增加专门的芯片来支持这个功能了?(DeepSeek V4.1) | https://bbs.pcbeta.com/viewthread-2085943-1-1.html
+[靠谱新闻] #9 | 19:20 | 国产大模型厂商加快升腾平台适配 | https://kaopu.news/story/2026-12-13/chinese-model-makers-expand-ascend-support-7b6dec
+[靠谱新闻] #25 | 19:20 | 财新称疑似AI代理集群攻击加速蔓延至全球金融机构 | https://kaopu.news/story/2026-12-12/suspected-ai-agent-attacks-global-finance-69f27f
+[腾讯新闻 综合早报] #10 | 19:20 | 不止DeepSeek！多家头部大模型厂商正与昇腾展开合作 | https://view.inews.qq.com/a/20261212A0EC5V00
+[腾讯新闻 综合早报] #11 | 19:20 | OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数 | https://view.inews.qq.com/a/20261212A0F2MO00
+[知乎] #12 | 19:20 | AI 影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？ | https://www.zhihu.com/question/2104229786180645670
+[知乎] #17 | 19:20 | OpenAI 连发 12 篇重大数学猜想研究手稿，涉及 Claude 未公开证明的 ABC 猜想，怎样看待双方竞争？ | https://www.zhihu.com/question/2115266573271421948
+[微博] #20 | 19:20 | 冯骥评GPT6.3 5分钟搓王者 | https://s.weibo.com/weibo?q=%E5%86%AF%E9%AA%A5%E8%AF%84GPT6.3%205%E5%88%86%E9%92%9F%E6%90%93%E7%8E%8B%E8%80%85&t=31&band_rank=20&Refer=top
+[微博] #28 | 19:20 | 女主是真人男主是AI | https://s.weibo.com/weibo?q=%23%E5%A5%B3%E4%B8%BB%E6%98%AF%E7%9C%9F%E4%BA%BA%E7%94%B7%E4%B8%BB%E6%98%AFAI%23&t=31&band_rank=28&Refer=top
+[格隆汇] #4 | 19:20 | 奥链（O链）行情启幕！直驱技术晋升为AI硬件重要细分赛道 | https://www.gelonghui.com/news/5376917
+[今日头条] #14 | 19:20 | 英国拟说服特朗普接受AI嵌入式评估 | https://www.toutiao.com/trending/7718714351976189482/
+[澎湃新闻] #16 | 19:20 | AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等 | https://m.thepaper.cn/newsDetail_forward_34689109
+[Steam] #18 | 19:20 | AION 2 | https://store.steampowered.com/app/3393110/AION_2/
+[牛客网] #19 | 19:20 | 大模型Agent面试高频追问：网页里的恶意指令怎么拦？ | https://www.nowcoder.com/discuss/960549943020625920
+[Solidot] #20 | 19:20 | Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书 | https://www.solidot.org/story?sid=86134
+
+## 国际媒体与官方博客 RSS（已过滤，无排名）
+[The Verge] #- | 12-13 03:13 | Researchers derailed AI cyberattacks with video games | https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+[TechCrunch AI] #- | 12-13 02:00 | Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+[TechCrunch AI] #- | 12-13 01:27 | OpenAI reportedly sees major revenue slowdown | https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+[The Verge] #- | 12-13 01:24 | OpenAI’s new water and power numbers are missing the big picture | https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+[The Verge] #- | 12-12 20:00 | AI fan films have none of their low-budget predecessors’ human charm | https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman
