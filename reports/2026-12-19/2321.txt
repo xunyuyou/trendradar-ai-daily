@@ -1,0 +1,185 @@
+# 全球 AI 热点精简数据 2026-12-19 2321 (Asia/Shanghai)
+# 来源: 已按 AI 关键词过滤的报告 | 热榜 161 条 | RSS 17 条
+# 字段: 来源 | 排名 | 时间 | 标题 | 链接
+
+## 热榜（已过滤）
+[AI 热点] #1 | 23:21 | Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器与 x86 形式化模型 | https://aihot.news/items/mz7pd1zi8jzt0qtopqgzly0nx
+[AI 热点] #2 | 23:21 | Anthropic 发布 Rust 风格编程语言 Rattle 研究预览 | https://aihot.news/items/n5aauwfx8jtuc71srr9htnge3
+[AI 热点] #3 | 23:21 | AI 当然做不出 GTA VI | https://aihot.news/items/pyzxp9ulo5a0j8d1cqgg21wmj
+[AI 热点] #4 | 23:21 | Looped Transformer、DGX Spark 上的 Qwen4 与开源权重差距 | https://aihot.news/items/lvll5ajy273q88jrut7dd8zk7
+[AI 热点] #5 | 23:21 | Anthropic 研究：多智能体 AI 系统易陷入官僚化与从众行为 | https://aihot.news/items/k6h2hgbz4r6ypo6opahbw7sus
+[AI 热点] #6 | 23:21 | 美国警方用 AI 数分钟比对弹壳，联邦专家警告或割裂全国犯罪数据库 | https://aihot.news/items/ox5gn5r413ybaato4ww4zloje
+[AI 热点] #7 | 23:21 | 前研究员指控 OpenAI 与 Anthropic 为竞争放松安全标准 | https://aihot.news/items/gu3ogbogvslz8nssd6b60v928
+[AI 热点] #8 | 23:21 | Anthropic 将在下一个 Opus 模型中封锁用户的大模型预训练研究请求 | https://aihot.news/items/gbk7y8lsiq45qio4qn1qmw905
+[AI 热点] #9 | 23:21 | 世界人工智能合作组织理事会全体会议在上海举行，进入实体化运行新阶段 | https://aihot.news/items/esw1rh1m1787da5em2ivxzaht
+[AI 热点] #10 | 23:21 | Google DeepMind 可解释性负责人 Neel Nanda 离职，警告 AI 可能失控 | https://aihot.news/items/qg828ugquba20i0pqcbuhwgjk
+[AI 热点] #11 | 23:21 | Andon Labs 推出 Vending-Bench 3，GPT-6.3 Astra 以 5.7 倍估值优势领跑 | https://aihot.news/items/lqump2vn5d0bgel1ig032l32e
+[AI 热点] #14 | 23:21 | Liquid AI 发布 ParaTTT：并行化测试时训练，训练速度达 TTT-MLP 的 7.3 倍 | https://aihot.news/items/cdj33qelr0kmprwm5x6ypbyde
+[AI 热点] #15 | 23:21 | 韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴 | https://aihot.news/items/ac6boflhk0jvti5pcd3ftlqnd
+[AI 热点] #16 | 23:21 | Andon Labs 推出 Vending-Bench 3，GPT-6.3 Astra 大幅领先 | https://aihot.news/items/ahzp33pfsoa00t6jj7iuao2dl
+[AI 热点] #17 | 23:21 | Anthropic 宣布下一代 Claude Opus 模型将屏蔽 LLM 预训练研究 | https://aihot.news/items/c4847sc5yq47dgut4tizvinve
+[AI 热点] #18 | 23:21 | 用 Claude Code 做端到端测试 | https://aihot.news/items/gsn7g4i4dukehp2sv3r54ofef
+[AI 热点] #19 | 23:21 | DeepSeek 3FS 论文披露 V4 系列 KV 缓存命中率，最高 97.6% | https://aihot.news/items/pixlqry5wkwjo12limummgarp
+[AI 热点] #20 | 23:21 | ChatGPT for Marketing 插件上线 | https://aihot.news/items/uav7qjotxi8k9yz8l11rawsu2
+[AI 热点] #22 | 23:21 | ChatGPT Windows 版上线 Skydive | https://aihot.news/items/nupem9fka30rk4wdexqv9f5qz
+[AI 热点] #23 | 23:21 | indigo 解读 Elad Gil 的 2027 AI 预测 | https://aihot.news/items/ciabed6c8jbdpgvtajisq7rpp
+[AI 热点] #24 | 23:21 | DeepSeek 更新开源分布式文件系统 3FS，首次公开系统论文 | https://aihot.news/items/oklrqneqte5bkro25as0ksber
+[AI 热点] #26 | 23:21 | AINews：OpenAI、Google、Thinking Machines 全双工语音模型竞逐，Atlassian CEO 谈 AI | https://aihot.news/items/id9z81hxoudstmm8u1qa11h7b
+[AI 热点] #27 | 23:21 | Salesforce 论文：提高推理强度让 AI 代码审查更贵 | https://aihot.news/items/i8tknyfk74fjxojcdrom8js1f
+[AI 热点] #28 | 23:21 | Meta 发布开源多模态模型 Muse Glimmer 1.5，32GB 显存可容纳 100 万词元上下文 | https://aihot.news/items/b5ktfyo36ji0pcoyw4ce5890k
+[AI 热点] #29 | 23:21 | OpenAI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管 | https://aihot.news/items/x0auopond9htiyxzb7gzq1vu2
+[AI 热点] #30 | 23:21 | OpenAI 联合 Etched 优化推理内核，DeepSeek-V3.1 解码最高提速 116% | https://aihot.news/items/ouxnfyokai58fc3mlhm6adstm
+[掘金] #1 | 23:21 | 同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕 | https://juejin.cn/post/7720206215184007206
+[掘金] #3 | 23:21 | GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑 | https://juejin.cn/post/7720228514255011859
+[掘金] #4 | 23:21 | 2027：AI 迎来十倍加速 | https://juejin.cn/post/7720244161286897679
+[掘金] #5 | 23:21 | 静态 UI 已死：把这 13 个动效仓库交给你的智能体 | https://juejin.cn/post/7719736821845704745
+[掘金] #11 | 23:21 | AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样 | https://juejin.cn/post/7720206324656357410
+[掘金] #12 | 23:21 | 前端做 AI 应用，90% 的人卡在流式渲染这一关 | https://juejin.cn/post/7719961911341056034
+[掘金] #15 | 23:21 | 从 ¥4.80 到 ¥0.024，差价 200 倍：彻底讲透大模型计费里的输入、输出与缓存命中 | https://juejin.cn/post/7719818138444103720
+[掘金] #17 | 23:21 | Vue3 实现输入框 AI 灰色补全（Ghost Text）：防抖、AbortController 取消与 Tab 采纳 | https://juejin.cn/post/7719770507374002216
+[掘金] #20 | 23:21 | 从 17 到 88 tok/s：8GB 显卡跑 Qwen4-35B 的 Basalt 部署实录 | https://juejin.cn/post/7720103820781436970
+[掘金] #23 | 23:21 | 给娃做个 AI 陪写作业助手：LangChain4j 入门（十六）：一键部署 | https://juejin.cn/post/7720145116907995186
+[掘金] #25 | 23:21 | AIX 把工具链从 Rust 换成 MoonBit，Wasm 体积降 90.6% | https://juejin.cn/post/7720135306116988943
+[掘金] #26 | 23:21 | 护城河正在论分钟蒸发：从 OpenAI Skydive 被 30 分钟开源复刻说起 | https://juejin.cn/post/7719961911341809698
+[掘金] #29 | 23:21 | 从网络安全到 AI 安全🎉 · 系列 01｜网络安全全景大扫盲：Web 代理、Burp 抓包改包、PoC 漏洞验证、攻击模拟与内网横向一篇讲透！ | https://juejin.cn/post/7720072182710091776
+[掘金] #30 | 23:21 | 太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！ | https://juejin.cn/post/7720133947695530024
+[MKT新闻] #1 | 23:21 | Russian sources said Russian forces struck a suspension bridge and an arch bridge in Zaporizhzhia, a river-crossing viaduct at the Dnipro Hydroelectric Power Plant, and substations in Dnipropetrovsk and Volyn regions. | https://mktnews.net/flashDetail.html?id=01a28ec6-3f3f-7449-ba12-288ae3e104ce
+[MKT新闻] #2 | 23:21 | Iran has banned all vessel traffic through the Strait of Hormuz until Sunday morning due to strong winds and rough seas, Iranian state media reported. | https://mktnews.net/flashDetail.html?id=01a28ebf-f9a3-7449-ba12-21edcc3e7942
+[MKT新闻] #5 | 23:21 | Romanian Defence Ministry: F-16 fighter pilots shot down a drone that violated the country’s airspace. | https://mktnews.net/flashDetail.html?id=01a28eb3-8bf0-7449-ba12-0d330390b7fc
+[MKT新闻] #7 | 23:21 | Xiamen University establishes School of Artificial Intelligence | https://mktnews.net/flashDetail.html?id=01a28ead-6909-7449-ba11-fb1eaef6282b
+[MKT新闻] #10 | 23:21 | Yemen’s Houthi forces claimed attacks on several oil, gas and power facilities in Saudi Arabia, including sites in Riyadh, Jizan and the Eastern Province. | https://mktnews.net/flashDetail.html?id=01a28e9b-eae5-7449-ba11-e6be8774e221
+[MKT新闻] #11 | 23:21 | Yemen’s Houthi movement said it had attacked the Al Madaya power plant in Saudi Arabia’s Jizan region for a second time. Saudi Arabia has not confirmed the claim. | https://mktnews.net/flashDetail.html?id=01a28e98-ad58-7449-ba11-dfa9c9f64cc8
+[MKT新闻] #17 | 23:21 | China's Special Representative for Latin American Affairs Qiu Xiaoqi Meets Delegation of Latin American Regional Officials | https://mktnews.net/flashDetail.html?id=01a28e7f-8b7a-7449-ba11-ab1789a3208c
+[MKT新闻] #18 | 23:21 | Ukraine's General Staff said Ukrainian forces struck the Ilsky oil refinery in Russia's Krasnodar region. | https://mktnews.net/flashDetail.html?id=01a28e7a-9097-7449-ba11-a68577666683
+[MKT新闻] #19 | 23:21 | Shanghai launches low-altitude safety platform to accelerate industry ecosystem development | https://mktnews.net/flashDetail.html?id=01a28e6e-3322-7449-ba11-9ad2f299becf
+[MKT新闻] #22 | 23:21 | China outlines practical support for World Artificial Intelligence Cooperation Organization | https://mktnews.net/flashDetail.html?id=01a28e5d-14b2-7449-ba11-80670fd7c078
+[MKT新闻] #23 | 23:21 | India's Eastern Coalfields Ltd. said eight more bodies were found underwater at a coal mine. Rescue teams are searching the site. | https://mktnews.net/flashDetail.html?id=01a28e58-cce3-7449-ba11-7c15d5e64e1c
+[MKT新闻] #24 | 23:21 | Yemen's Houthis said they attacked three power stations in Saudi Arabia's JIZAN region; Saudi Arabia has not confirmed the claim. | https://mktnews.net/flashDetail.html?id=01a28e51-c51b-7449-ba11-75f651d44de7
+[MKT新闻] #26 | 23:21 | China's first AI industry science association established in Hangzhou | https://mktnews.net/flashDetail.html?id=01a28e4f-d6e4-7449-ba11-61e5dba50270
+[MKT新闻] #29 | 23:21 | South Korea plans to reduce its dependence on Middle Eastern energy imports over the long term, President Lee Jae-myung said. The share once exceeded 70%, fell to around 50% and later rebounded to about 60%; adjustments are ongoing. | https://mktnews.net/flashDetail.html?id=01a28e40-4b79-7449-ba11-4e1005e69cb1
+[Hacker News] #1 | 23:21 | Anthropic is becoming one of the greatest threats to scientific freedom | https://news.ycombinator.com/item?id=50965083
+[Hacker News] #2 | 23:21 | Former employees say OpenAI and Anthropic prioritized winning over safety | https://news.ycombinator.com/item?id=50964854
+[Hacker News] #4 | 23:21 | Wix refunded my com domain transfer, locked my account, and now claims ownership | https://news.ycombinator.com/item?id=50962809
+[Hacker News] #7 | 23:21 | Expanding our safeguards on AI research | https://news.ycombinator.com/item?id=50960304
+[Hacker News] #9 | 23:21 | Three bugs in Anthropic's verified Rattle parser | https://news.ycombinator.com/item?id=50958822
+[Hacker News] #15 | 23:21 | Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) | https://news.ycombinator.com/item?id=50956530
+[Hacker News] #18 | 23:21 | Gemini Helium | https://news.ycombinator.com/item?id=50953587
+[Hacker News] #19 | 23:21 | Anthropic's Rattle Language | https://news.ycombinator.com/item?id=50953345
+[Hacker News] #20 | 23:21 | GPT‑Live‑1.2 with full-duplex video | https://news.ycombinator.com/item?id=50953208
+[华尔街见闻 快讯] #10 | 23:21 | 王毅发布中方支持世界人工智能合作组织发展务实举措 | https://wallstreetcn.com/livenews/3218003
+[华尔街见闻 快讯] #13 | 23:21 | 全国首个人工智能产业科协在杭州成立，首批成员单位47家 | https://wallstreetcn.com/livenews/3218000
+[华尔街见闻 快讯] #14 | 23:21 | 世界人工智能合作组织正式投入实体化运行，王毅：要让安全可控成为压舱石 | https://wallstreetcn.com/livenews/3217999
+[华尔街见闻 快讯] #16 | 23:21 | 人工智能产业科协在杭州成立 | https://wallstreetcn.com/livenews/3217997
+[华尔街见闻 快讯] #17 | 23:21 | 中国联通：2027年将强“算力” 推进重资产轻量化新运营 | https://wallstreetcn.com/livenews/3217996
+[华尔街见闻 快讯] #18 | 23:21 | 报道：黄仁勋曾就AI芯片出口管制施压拜登政府 | https://wallstreetcn.com/livenews/3217995
+[华尔街见闻 快讯] #19 | 23:21 | 世界人工智能合作组织进入实体化运行新阶段。（新华社） | https://wallstreetcn.com/livenews/3217994
+[华尔街见闻 快讯] #25 | 23:21 | 游戏产业人士：AI正创造游戏泛滥时代，资本不再是核心壁垒 | https://wallstreetcn.com/livenews/3217986
+[华尔街见闻 最新] #1 | 23:21 | AI企业就算倒闭，留下的GPU和数据中心也是抢手货 | https://wallstreetcn.com/charts/41960399
+[华尔街见闻 最新] #3 | 23:21 | 谁能决定美国AI基建的成败？高盛点名数据中心建设关键州 | https://wallstreetcn.com/articles/3788496
+[华尔街见闻 最新] #6 | 23:21 | 美民主党，拟在新一届国会优先推动AI监管立法 | https://wallstreetcn.com/articles/3788515
+[华尔街见闻 最新] #8 | 23:21 | 华尔街最准分析师Yardeni：AI泡沫正在“漏气”而非破裂 | https://wallstreetcn.com/charts/41960396
+[华尔街见闻 最新] #10 | 23:21 | 广发证券刘晨明：AI不是传统周期，走熊也别急着抛弃 | https://wallstreetcn.com/charts/41960395
+[华尔街见闻 最新] #12 | 23:21 | AI助攻黑客全球围猎企业！CEO们慌了：囤物资、雇谈判专家、打印关键文件 | https://wallstreetcn.com/articles/3788504
+[华尔街见闻 最新] #13 | 23:21 | Anthropic开源编程语言Rattle！Rust危？ | https://wallstreetcn.com/articles/3788508
+[财联社 电报] #2 | 23:21 | 厦门大学成立人工智能学院 | https://api3.cls.cn/share/article/2566875?os=web&sv=7.7.5&app=
+[财联社 电报] #4 | 23:21 | 中国联通：2027年将强“算力” 推进重资产轻量化新运营 | https://api3.cls.cn/share/article/2566865?os=web&sv=7.7.5&app=
+[财联社 电报] #6 | 23:21 | 王毅发布中方支持世界人工智能合作组织发展务实举措 | https://api3.cls.cn/share/article/2566869?os=web&sv=7.7.5&app=
+[财联社 电报] #7 | 23:21 | 人工智能产业科协在杭州成立 | https://api3.cls.cn/share/article/2566866?os=web&sv=7.7.5&app=
+[财联社 电报] #14 | 23:21 | 王毅出席世界人工智能合作组织理事会全体会议 | https://api3.cls.cn/share/article/2566854?os=web&sv=7.7.5&app=
+[财联社 电报] #17 | 23:21 | 美民主党拟在新一届国会优先推动AI监管立法 | https://api3.cls.cn/share/article/2566850?os=web&sv=7.7.5&app=
+[财联社 电报] #21 | 23:21 | 世界人工智能合作组织进入实体化运行新阶段 | https://api3.cls.cn/share/article/2566844?os=web&sv=7.7.5&app=
+[V2EX] #5 | 23:21 | 开源 Pilothouse｜一张架构图管十几个项目，手机上用 AI 排障，一键生成 Codex 工单 | https://www.v2ex.com/t/1265972
+[V2EX] #7 | 23:21 | 做了一个叫「墨河」的 AI 图文创作工具，想让做小红书图文这件事简单一点 | https://www.v2ex.com/t/1265959
+[V2EX] #12 | 23:21 | 自己做了个生肉漫画 AI 翻译工具 Rawless，支持整话 CBZ/ZIP/PDF 与韩漫长条漫 | https://www.v2ex.com/t/1265947
+[V2EX] #13 | 23:21 | [开源] 做了个微信桥，在微信里用电脑上的 Codex，还能拉几个 AI 一起干活 | https://www.v2ex.com/t/1265944
+[V2EX] #22 | 23:21 | 看到 Anthropic 开源 Rattle，分享我这几个月做的另一条路线：零依赖双端原生 AI 编程语言 Dopant（内置汇编器 + 自举） | https://www.v2ex.com/t/1265881
+[V2EX] #23 | 23:21 | 做了个零依赖小工具 Replica，给 Claude Code / Codex 加个个人语风库和写后把关 Hook | https://www.v2ex.com/t/1265879
+[V2EX] #25 | 23:21 | gemini 不遵从命令 | https://www.v2ex.com/t/1265874
+[IT之家] #4 | 23:21 | 为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型 | https://www.ithome.com/1/044/616.htm
+[IT之家] #10 | 23:21 | 联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元 | https://www.ithome.com/1/044/610.htm
+[IT之家] #14 | 23:21 | 科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元 | https://www.ithome.com/1/044/606.htm
+[IT之家] #26 | 23:21 | 总部设中国上海，世界人工智能合作组织进入实体化运行新阶段 | https://www.ithome.com/1/044/591.htm
+[IT之家] #28 | 23:21 | 旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2 | https://www.ithome.com/1/044/589.htm
+[IT之家] #29 | 23:21 | 摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40% | https://www.ithome.com/1/044/588.htm
+[财联社 深度] #5 | 23:21 | 对外收紧、对内放行？Anthropic大幅更新模型安全限制 | https://www.cls.cn/detail/2566856
+[财联社 深度] #8 | 23:21 | 华安证券研究所所长尹沿技：AI行情有望迎来第三波上涨，物理AI正接棒进入合同验真期 | https://www.cls.cn/detail/2566830
+[财联社 深度] #9 | 23:21 | 粤港湾智算董事会主席罗介平：AI算力基础设施景气度至少还有十年 | https://www.cls.cn/detail/2566819
+[财联社 深度] #11 | 23:21 | AI投资进入下半场 2027半导体产业何去何从？ | https://www.cls.cn/detail/2566809
+[财联社 深度] #26 | 23:21 | 美股收盘：三大指数均涨超1% Anthropic劲升近13%市值首破2万亿 | https://www.cls.cn/detail/2566695
+[财联社 深度] #27 | 23:21 | OpenAI升级语音模型 ChatGPT向真人交流体验再进一步 | https://www.cls.cn/detail/2566671
+[FreeBuf] #2 | 23:21 | GPT-6.3 Astra可通过视频推测手机PIN；微软警告Windows更新可能致PC无法启动｜FreeBuf周报 | https://www.freebuf.com/articles/519040.html
+[FreeBuf] #5 | 23:21 | Storm-3358关联团伙利用AI Agent入侵银行，篡改支付系统窃取资金 | https://www.freebuf.com/articles/ai-security/519046.html
+[FreeBuf] #8 | 23:21 | 国产开源工具AIBeat入选海外热门AI安全榜单，主攻Agent运行时评测 | https://www.freebuf.com/articles/ai-security/518844.html
+[FreeBuf] #14 | 23:21 | Gemini Titanium辅助研究人员48小时发现超百个0Day漏洞，能力领先同类模型 | https://www.freebuf.com/news/518841.html
+[FreeBuf] #20 | 23:21 | 据报AI攻击利用NemesIIS漏洞，入侵美国司法部系统 | https://www.freebuf.com/articles/ai-security/518695.html
+[GitHub] #4 | 23:21 | HiveForensics-AI /      knolo-core | https://github.com/HiveForensics-AI/knolo-core
+[GitHub] #6 | 23:21 | commaai /      openpilot | https://github.com/commaai/openpilot
+[GitHub] #8 | 23:21 | NVIDIA /      physicsnemo | https://github.com/NVIDIA/physicsnemo
+[GitHub] #10 | 23:21 | 0x4m4 /      hexstrike-ai | https://github.com/0x4m4/hexstrike-ai
+[GitHub] #13 | 23:21 | google-gemini /      gemini-skills | https://github.com/google-gemini/gemini-skills
+[靠谱新闻] #2 | 23:21 | 世界人工智能合作组织在上海正式投入运作 | https://kaopu.news/story/2026-12-19/world-ai-cooperation-organization-launches-956783
+[靠谱新闻] #5 | 23:21 | 多州总检长达成协议要求Character.AI买家加强保障 | https://kaopu.news/story/2026-12-19/attorneys-general-character-ai-buyer-safety-deal-abb540
+[靠谱新闻] #7 | 23:21 | 英伟达据报要求新兴云服务商核查客户下游算力获取方 | https://kaopu.news/story/2026-12-19/nvidia-neoclouds-audit-downstream-compute-users-4f42e8
+[靠谱新闻] #10 | 23:21 | 《科学》将人工智能带来的数学研究变革列为头号突破 | https://kaopu.news/story/2026-12-19/science-names-ai-math-research-top-breakthrough-c17932
+[Solidot] #5 | 23:21 | Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想 | https://www.solidot.org/story?sid=86206
+[Solidot] #9 | 23:21 | 英国手语新增 100 个 AI 相关词汇 | https://www.solidot.org/story?sid=86201
+[Solidot] #12 | 23:21 | Adobe 为其应用加入生成式 AI 关闭开关 | https://www.solidot.org/story?sid=86197
+[Solidot] #18 | 23:21 | Google 将允许美国学校退出 AI Mode | https://www.solidot.org/story?sid=86191
+[知乎] #7 | 23:21 | 怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？ | https://www.zhihu.com/question/2117543860473684943
+[知乎] #12 | 23:21 | 如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？ | https://www.zhihu.com/question/2117572483922633444
+[知乎] #15 | 23:21 | 如何评价 Anthropic 公司发布的编程语言 Rattle？ | https://www.zhihu.com/question/2117419187467559323
+[知乎] #16 | 23:21 | 网传「本质哥」张林患双相情感障碍，真实情况如何？AI 行业极速内卷，会给从业者带来怎样的心理压力？ | https://www.zhihu.com/question/2117276225890807907
+[格隆汇] #1 | 23:21 | 智能之上：知乎2026电Club新知技术大会聚焦AI与未来出行 | https://www.gelonghui.com/news/5381586
+[格隆汇] #2 | 23:21 | 华泰证券：AI注入新需求后，商业航天、量子、端侧等方向值得关注 | https://www.gelonghui.com/news/5381585
+[格隆汇] #3 | 23:21 | 美股异动丨Anthropic涨超4%，再创历史新高 | https://www.gelonghui.com/news/5381558
+[ProductHunt] #3 | 23:21 | Agentrail | https://www.producthunt.com/products/agentrail-2
+[ProductHunt] #6 | 23:21 | DeepSeek-V4.1-Flash-1214 | https://www.producthunt.com/products/deepseek
+[ProductHunt] #20 | 23:21 | Gemini Helium | https://www.producthunt.com/products/gemini-helium
+[贴吧] #3 | 23:21 | AI焦虑的解药是睡大觉 | https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=AI%E7%84%A6%E8%99%91%E7%9A%84%E8%A7%A3%E8%8D%AF%E6%98%AF%E7%9D%A1%E5%A4%A7%E8%A7%89&topic_id=28375160
+[贴吧] #18 | 23:21 | 美国四州起诉中美9家AI巨头 | https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8E9%E5%AE%B6AI%E5%B7%A8%E5%A4%B4&topic_id=28375042
+[贴吧] #23 | 23:21 | XQC靠吐槽AI做出游戏 | https://tieba.baidu.com/hottopic/browse/hottopic?amp%3Btopic_name=XQC%E9%9D%A0%E5%90%90%E6%A7%BDAI%E5%81%9A%E5%87%BA%E6%B8%B8%E6%88%8F&topic_id=28374837
+[华尔街见闻 最热] #3 | 23:21 | 美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨 | https://wallstreetcn.com/articles/3788416
+[华尔街见闻 最热] #4 | 23:21 | 严控RSI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始 | https://wallstreetcn.com/articles/3788487
+[华尔街见闻 最热] #8 | 23:21 | 国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会 | https://wallstreetcn.com/articles/3788443
+[腾讯新闻 综合早报] #9 | 23:21 | Anthropic官宣：封锁大模型预训练研究 | https://view.inews.qq.com/a/20261219A070NI00
+[腾讯新闻 综合早报] #10 | 23:21 | OpenAI升级语音模型，ChatGPT向真人交流体验再进一步 | https://view.inews.qq.com/a/20261219A038WU00
+[腾讯新闻 综合早报] #11 | 23:21 | 谷歌又掀桌子了，Gemini Helium让AI组团干活 | https://view.inews.qq.com/a/20261219A05CYX00
+[卫星通讯社] #2 | 23:21 | 俄外交部：联大通过俄罗斯提出的人工智能决议草案 | https://sputniknews.cn/20261219/1074737270.html
+[卫星通讯社] #5 | 23:21 | 王毅：中国反对利用人工智能制造“硅幕” | https://sputniknews.cn/20261219/1074736918.html
+[联合早报] #2 | 23:21 | 王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争 | https://www.zaochenbao.com/news/china/202612/1987501.html
+[联合早报] #30 | 23:21 | 韩国拟以AI防御AI网络攻击 黑客犯罪最高刑期翻倍 | https://www.zaochenbao.com/news/politics/202612/1987469.html
+[牛客网] #7 | 23:21 | GPT6.3 出来后，大厂人的讨论 | https://www.nowcoder.com/discuss/962857716441944064
+[远景论坛] #7 | 23:21 | NVIDIA RTX Spark 电脑系统初始化前备份 | https://bbs.pcbeta.com/viewthread-2085968-1-1.html
+[远景论坛] #13 | 23:21 | Win11 27H2 29xxx 支持 PQC Secure Boot，这个是升级 BIOS、或者是主板上需要增加专门的芯片来支持这个功能了?(DeepSeek V4.1) | https://bbs.pcbeta.com/viewthread-2085943-1-1.html
+[法布财经 头条] #11 | 23:21 | AI吓跌了比特币：暴跌原因与量子安全风险解析 | https://www.fastbull.com/cn/news-detail/4387986_1
+[法布财经 头条] #19 | 23:21 | 英伟达GPU租金跌三成？B200按需时租降至8.95美元 | https://www.fastbull.com/cn/newsdetail/4387913_1
+[凤凰网] #11 | 23:21 | 疯狂！美国科技巨头让AI“读书”，把书脊切掉放进扫描仪 | https://news.ifeng.com/c/8yzRukYIWAE
+[凤凰网] #12 | 23:21 | 借力中国开源模型，法国AI独苗叫板DeepSeek | https://news.ifeng.com/c/8yzGLsfqBEo
+[Steam] #15 | 23:21 | AION 2 | https://store.steampowered.com/app/3393110/AION_2/
+[Steam] #24 | 23:21 | Tom Clancy's Rainbow Six Siege | https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/
+[虫部落] #1 | 23:21 | 做个调研，到底大家对 AI 那一块比较感兴趣？ | https://www.chongbuluo.com/thread-25359-1-1.html
+[法布财经 快讯] #2 | 23:21 | 美国的银行高管警告称，黑客可能正准备通过人工智能网络攻击扰乱美国金融系统。 | https://www.fastbull.com/cn/fastshort/4384268_212_1
+[雪球] #2 | 23:21 | Anthropic | https://xueqiu.com/s/ANT
+[少数派] #8 | 23:21 | 2026 全球主流 AI 大模型实测盘点 | https://sspai.com/post/120297
+[金十数据] #12 | 23:21 | 北京人形称对Astra没那么焦虑，明年有望实现具身智能GPT时刻 | https://flash.jin10.com/detail/20261219222705869800
+[微博] #18 | 23:21 | 监控AI思考只剩3到12个月 | https://s.weibo.com/weibo?q=%E7%9B%91%E6%8E%A7AI%E6%80%9D%E8%80%83%E5%8F%AA%E5%89%A93%E5%88%B012%E4%B8%AA%E6%9C%88&t=31&band_rank=18&Refer=top
+[参考消息] #20 | 23:21 | 美国多州提起诉讼要求严管AI模型 | https://ckxxapp.ckxx.net/pages/2026/12/19/a6f0dd6ed5fc4c0196a216fa26764445.html
+
+## 国际媒体与官方博客 RSS（已过滤，无排名）
+[The Verge] #- | 12-19 23:00 | The year AI got better, and the backlash got worse | https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
+[Hacker News] #- | 12-19 22:06 | Anthropic is becoming one of the greatest threats to scientific freedom | https://twitter.com/mark_k/status/2134189805395120497
+[The Verge] #- | 12-19 22:00 | Of course AI can’t make GTA VI | https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
+[The Verge] #- | 12-19 22:00 | It sure looks like LG tried to cheat on TV benchmarks earlier this year | https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
+[Hacker News] #- | 12-19 21:39 | Former employees say OpenAI and Anthropic prioritized winning over safety | https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
+[Hacker News] #- | 12-19 16:04 | Wix refunded my com domain transfer, locked my account, and now claims ownership | https://news.ycombinator.com/item?id=50962809
+[Hacker News] #- | 12-19 09:45 | Expanding our safeguards on AI research | https://www.anthropic.com/news/expanding-safeguards-ai-research
+[TechCrunch AI] #- | 12-19 07:43 | a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse | https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
+[Hacker News] #- | 12-19 07:17 | Three bugs in Anthropic's verified Rattle parser | https://modulovalue.com/blog/bugs-in-a-verified-parser/
+[The Verge] #- | 12-19 07:04 | ChatGPT’s Skydive voice control is now on Windows | https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+[TechCrunch AI] #- | 12-19 06:19 | EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension | https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+[TechCrunch AI] #- | 12-19 04:48 | Anthropic wants to pace AI development. Wall Street is betting on acceleration. | https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+[Hacker News] #- | 12-19 03:57 | Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) | https://github.com/V3sr/chonk.cpp
+[Hacker News] #- | 12-19 00:33 | Gemini Helium | https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+[Hacker News] #- | 12-19 00:15 | Anthropic's Rattle Language | https://github.com/anthropics/rattle
+[Hacker News] #- | 12-19 00:04 | GPT‑Live‑1.2 with full-duplex video | https://openai.com/index/introducing-gpt-live-1-2/
+[TechCrunch AI] #- | 12-19 00:00 | OpenAI adds live video chat to ChatGPT | https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
